@@ -21,6 +21,17 @@ a{color:var(--blue2)}
 img{max-width:100%;display:block}
 .wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,16px)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.cs{margin-top:34px}
+.cs .lead{color:#c7d1e2;margin:8px 0 0;max-width:820px}
+.cs .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+.cs .facts div{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px}
+.cs .facts b{display:block;font-size:20px;color:#fff}.cs .facts small{color:var(--soft)}
+.cs ul{margin:10px 0 0;padding-left:18px;color:#c7d1e2}.cs li{margin:4px 0}
+.cs h4{font-size:16px;margin:0}
+.cs .steps{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.cs .steps span{font-size:13px;padding:5px 10px;border-radius:8px;background:var(--panel2);border:1px solid var(--line)}
+.cs .steps span.m{border-color:#f59e0b;color:#fbbf24}
+@media(max-width:860px){.cs .facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -140,6 +151,40 @@ img{max-width:100%;display:block}
 <section class="sec" id="projects"><div class="wrap">
 <div class="kick">Portfolio</div><h2>Projects I have built</h2>
 <div class="c3" id="plist"></div>
+<div class="cs card" id="case-files">
+ <span class="badge go">Case study · In progress (design stage)</span>
+ <h3 style="font-size:22px">Noble Services Files – secure cloud shared-folder system</h3>
+ <p class="lead">A secure, cloud-based shared-folder system for a Qatar services company, designed and built in-house by the IT team on hosting the company already paid for, with a budget of QAR 0. My role: IT Admin and project owner. I planned the project, wrote the charter, designed the system with the IT Support colleague, built and tested the prototype and the working system, and run the project in the company’s own project tracker.</p>
+ <div class="facts">
+  <div><b>QAR 0</b><small>Budget – existing cPanel hosting</small></div>
+  <div><b>QAR 9,000</b><small>Static IP cost avoided</small></div>
+  <div><b>99</b><small>Automated end-to-end checks passing</small></div>
+  <div><b>4 Feb 2027</b><small>Planned go-live</small></div>
+ </div>
+ <div class="g2">
+  <div>
+   <h4>The problem</h4>
+   <ul><li>Company files were passed around by email, WhatsApp and USB sticks.</li><li>Nobody knew which copy was the latest, who had opened sensitive files such as salary sheets, or what a leaver still had.</li><li>There was no budget for a paid file-sharing product.</li></ul>
+   <h4 style="margin-top:18px">Goals</h4>
+   <ul><li>One private, secure place for every department’s files.</li><li>Password plus a 6-digit phone code (two-factor) for every sign-in.</li><li>No access from outside the office unless the IT administrator approves working from home.</li><li>Only the person who uploaded a file can delete it.</li><li>Every action recorded in an activity log.</li></ul>
+  </div>
+  <div>
+   <h4>The solution</h4>
+   <ul><li><b>Two websites, one program:</b> a staff site (department folders, uploads, access requests, recycle bin, “ask to work from home”) and an office-only admin site (approvals, staff, departments, activity log, health checks).</li><li><b>Owner-only delete</b> and an <b>office-network rule</b>, with time-limited work-from-home approvals of 1, 7, 30 or 90 days.</li><li><b>Dynamic IP solved for free:</b> an office PC reports the current office address every 5 minutes, with approved office PCs as backup, instead of a QAR 9,000 static IP. I presented four options to the Operations Manager and recommended the free one.</li><li>Files stored outside the web folders under random names; every download checked and logged.</li></ul>
+  </div>
+ </div>
+ <h4 style="margin-top:20px">Security</h4>
+ <div class="chips" style="margin-top:10px"><span>2FA (authenticator app)</span><span>AES-256-GCM secrets</span><span>CSRF protection</span><span>Lockout after 5 failures</span><span>Address blocking</span><span>30-min idle sign-out</span><span>Script files blocked</span><span>100 MB limit</span><span>30-day recycle bin</span><span>Daily + weekly off-site backups</span></div>
+ <h4 style="margin-top:20px">Technology</h4>
+ <div class="chips" style="margin-top:10px"><span>PHP 8</span><span>MySQL</span><span>cPanel (AutoSSL, backups)</span><span>Google / Microsoft Authenticator</span><span>HTML/CSS/JavaScript prototype</span><span>Python end-to-end tests</span></div>
+ <h4 style="margin-top:20px">How the project is run</h4>
+ <p style="color:#c7d1e2;margin:8px 0 0">A full project charter (objective, scope, 6 stages, 32 tasks, roles, success measures, risk register, communication plan, change control), tracked in the company’s own project tracker with stage and task alarms, reminder emails and an automatically drawn life cycle. Sponsor: the Operations Manager.</p>
+ <div class="steps"><span>Start · 6 Dec 2026</span><span>1 Design</span><span class="m">Sponsor sign-off · 17 Dec</span><span>2 Set up</span><span>3 Build and install</span><span>4 Testing and security</span><span class="m">Go-live decision · 28 Jan</span><span>5 Training and go-live · 4 Feb 2027</span><span>6 Support and close · 18 Feb 2027</span></div>
+ <p style="color:var(--soft);margin:14px 0 0"><b style="color:#fff">Status (Dec 2026):</b> Stage 1 (Design) in progress. Charter complete, office network checked with Ooredoo, prototype ready, kick-off with the sponsor booked. Working system built and tested; installation planned for January 2027.</p>
+ <h4 style="margin-top:22px">Screens and diagrams</h4>
+ <p style="color:var(--soft);margin:6px 0 0">All screenshots use demo data (made-up names and example addresses). Tap to enlarge.</p>
+ <div class="gal" id="nsf"></div>
+</div>
 <h3 style="font-size:20px;margin-top:34px">Work evidence</h3>
 <p style="color:var(--soft);margin:6px 0 0">Screenshots from live systems I built. Sensitive details are hidden. Tap to enlarge.</p>
 <div class="gal" id="work"></div>
@@ -322,7 +367,7 @@ const jobs=[
 document.getElementById('jobs').innerHTML=jobs.map(([d,t,r,c,b])=>`<div class="job card"><div class="jh"><h3>${esc(r)}${t?`<span class="tag">${esc(t)}</span>`:''}</h3><span class="dt">${esc(d)}</span></div><p class="co">${esc(c)}</p><ul>${b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
 
 document.getElementById('plist').innerHTML=[
- ['go','In progress','Cloud shared folder platform','A cloud-based platform for teams to store, share and manage files securely, with user accounts and access permissions.',['Cloud','Access control','Security']],
+ ['go','In progress · case study below','Noble Services Files – cloud shared folders','Secure shared-folder system built in-house on a QAR 0 budget: two-factor sign-in, office-network rule with approved work from home, owner-only delete and a full activity log.',['PHP 8','MySQL','2FA','Security']],
  ['ok','Delivered','Online stores with payment integration','E-commerce stores for Active8 with integrated payment gateway APIs.',['Web','Payment APIs','JavaScript']],
  ['ok','Live · production','HR Portal – Noble Services & Q360','People, payroll and contracts in one place for two companies: staff records and documents, attendance and payroll, leave, tickets and settlements. Role-based access with every sign-in logged; backend on Supabase (PostgreSQL).',['Supabase','PostgreSQL','Auth','Web app']],
  ['ok','Live','Staff Portal – Aldehreez Manpower','Staff web app built on Firebase, using Firestore for data and Firebase Authentication for secure sign-in.',['Firebase','Firestore','Authentication']],
@@ -341,6 +386,7 @@ const th=([s,t,d])=>`<button class="th" data-src="${esc(s)}" data-t="${esc(t)}">
 document.getElementById('gal').innerHTML=gal.map(th).join('');
 document.getElementById('review').innerHTML=[['work-jcerp-review.jpg','JCERP – submitted review','Reviewer record on Digital Commons, Nov 2026'],['work-jcerp-thanks.jpg','JCERP – editors\' thank-you','Confirmation from the journal editors']].map(th).join('');
 document.getElementById('work').innerHTML=[['work-hr-login.jpg','HR Portal – sign-in screen','Multi-company, role-based access'],['work-hr-supabase.jpg','HR Portal – Supabase backend','Production database, healthy status'],['work-staff-firebase.jpg','Staff Portal – Firebase project','Firestore and Authentication']].map(th).join('');
+document.getElementById('nsf').innerHTML=[['nsf-01.jpg','Staff sign-in','Shows the “Office network” badge'],['nsf-02.jpg','Two-factor step','6-digit code from the phone (demo shows it on screen)'],['nsf-03.jpg','Staff home','Own department’s Internal and Shared folders; others need a request'],['nsf-04.jpg','Inside a folder','Only the uploader can delete a file'],['nsf-05.jpg','Outside the office','Waits for the administrator to approve working from home'],['nsf-06.jpg','Admin overview','What needs attention today, storage, latest activity'],['nsf-07.jpg','Work-from-home approvals','Approve or deny for a set number of days'],['nsf-08.jpg','Activity log','Every action recorded, exportable to CSV'],['nsf-09.jpg','System health checks','HTTPS, secure cookies, storage outside web root, 2FA'],['nsf-10.jpg','Architecture','Two websites, one program, one database, private file store'],['nsf-11.jpg','Project life cycle','Stages with the sponsor’s decision points'],['nsf-12.jpg','Tracker life cycle','Drawn automatically by the project tracker']].map(th).join('');
 document.getElementById('cvw').innerHTML=[['cv-1.jpg','CV – page 1','Profile, education, research, experience'],['cv-2.jpg','CV – page 2','Experience, certifications, skills, references']].map(th).join('');
 
 const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbt=document.getElementById('lbt');
