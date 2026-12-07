@@ -159,7 +159,13 @@ img{max-width:100%;display:block}
   <h3>Peer-reviewed journal submission</h3>
   <p>Preparing the VAPT study for submission to the Journal of Cybersecurity Education, Research and Practice (JCERP).</p>
  </div>
+ <div class="card">
+  <span class="badge ok">Completed · Nov 2026</span>
+  <h3>Peer Reviewer – JCERP</h3>
+  <p>Invited by the editor to review a manuscript for the Journal of Cybersecurity Education, Research and Practice (Kennesaw State University, Elsevier Digital Commons). Submitted a full review report with a recommendation.</p>
+ </div>
 </div>
+<div class="gal" id="review" style="margin-top:22px"></div>
 </div></section>
 
 <style>
@@ -333,6 +339,7 @@ document.getElementById('certs').innerHTML=[['Certified Ethical Hacker (CEH v12)
 const gal=[['result-bingham.jpg','BSc IT – Final results','Bingham University · CGPA 3.63, Second Class Upper'],['cert-ceh-aptech.jpg','CEH v12 – Certificate of Completion','Aptech Qatar, July 2024'],['cert-ceh-ec.jpg','CEH v12 – Certificate of Attendance','EC-Council, August 2024'],['cert-alison-itm.jpg','Diploma in IT Management','Alison, 85%'],['cert-thm.jpg','Introduction to Cyber Security','TryHackMe, 2024']];
 const th=([s,t,d])=>`<button class="th" data-src="${esc(s)}" data-t="${esc(t)}"><img src="${esc(s)}" alt="${esc(t)}" loading="lazy"><span>${esc(t)}</span><small>${esc(d)}</small></button>`;
 document.getElementById('gal').innerHTML=gal.map(th).join('');
+document.getElementById('review').innerHTML=[['work-jcerp-review.jpg','JCERP – submitted review','Reviewer record on Digital Commons, Nov 2026'],['work-jcerp-thanks.jpg','JCERP – editors\' thank-you','Confirmation from the journal editors']].map(th).join('');
 document.getElementById('work').innerHTML=[['work-hr-login.jpg','HR Portal – sign-in screen','Multi-company, role-based access'],['work-hr-supabase.jpg','HR Portal – Supabase backend','Production database, healthy status'],['work-staff-firebase.jpg','Staff Portal – Firebase project','Firestore and Authentication']].map(th).join('');
 document.getElementById('cvw').innerHTML=[['cv-1.jpg','CV – page 1','Profile, education, research, experience'],['cv-2.jpg','CV – page 2','Experience, certifications, skills, references']].map(th).join('');
 
