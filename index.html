@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joseph Edwin Agbo</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a polished, standard dark developer portfolio
+   IDEA a professional profile site: hero, about, experience, projects, research, credentials, CV, contact
+   PICTURE hero with photo, title and key figures; real certificate and CV images below
+   COLOUR near-black navy #0a0f1c ground, panels #111a2c, ink #e7ecf5, one blue #3b82f6
+   TYPE Inter throughout
+   LAYOUT laptop: sticky nav, two-column hero, card grids; phone: single column */
+:root{color-scheme:dark;--bg:#0a0f1c;--panel:#111a2c;--panel2:#16213a;--ink:#e7ecf5;--soft:#9aa8bf;--line:#1f2b45;--blue:#3b82f6;--blue2:#60a5fa}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.15;letter-spacing:-.015em}
+a{color:var(--blue2)}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,16px)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:rgba(10,15,28,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;min-height:62px;padding-block:8px}
+.logo{font-weight:800;font-size:18px;color:var(--ink);text-decoration:none;margin-right:auto}
+.logo span{color:var(--blue)}
+.menu{display:flex;flex-wrap:wrap;gap:2px 18px}
+.menu a{color:var(--soft);text-decoration:none;font-size:15px;font-weight:500;padding:6px 0}
+.menu a:hover,.menu a:focus-visible{color:#fff}
+</style>
+<nav class="nav"><div class="wrap">
+<a class="logo" href="#top">Joseph <span>Agbo</span></a>
+<div class="menu"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#books">Books</a><a href="#scholarships">Scholarships</a><a href="#certificates">Certificates</a><a href="#cv">CV</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<style>
+.hero{padding:64px 0 40px;background:radial-gradient(ellipse at 75% 20%,rgba(59,130,246,.18),transparent 60%)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:36px;align-items:center}
+.hi{color:var(--blue2);font-weight:600;font-size:16px}
+.hero h1{font-size:clamp(36px,5.4vw,56px);font-weight:800;margin-top:8px}
+.role{font-size:clamp(18px,2.2vw,22px);color:var(--soft);margin:12px 0 0;font-weight:500}
+.intro{margin:18px 0 0;max-width:60ch;color:#c7d1e2}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:var(--panel)}
+.b.p{background:var(--blue);border-color:var(--blue);color:#fff}
+.b:hover{border-color:var(--blue2)}
+.b:focus-visible{outline:3px solid var(--blue2);outline-offset:2px}
+.pic{position:relative;justify-self:center;width:min(320px,100%)}
+.pic img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:20px;border:1px solid var(--line)}
+.pic::before{content:"";position:absolute;inset:-10px 10px 10px -10px;border:2px solid var(--blue);border-radius:22px;z-index:-1}
+.chipq{position:absolute;left:-14px;bottom:22px;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14px;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.chipq b{display:block;color:var(--blue2)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:40px}
+.st{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.st b{display:block;font-size:30px;font-weight:800;line-height:1.1}
+.st span{color:var(--soft);font-size:14px}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}.pic{order:-1;width:min(240px,70%)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header class="hero" id="top"><div class="wrap">
+<div class="hgrid">
+ <div>
+  <div class="hi">Hello, I'm</div>
+  <h1>Joseph Edwin Agbo</h1>
+  <p class="role">IT Administrator · Backend Developer · Cybersecurity · Author</p>
+  <p class="intro">IT professional in Doha with 8+ years of hands-on experience. I run IT, networks and security for three companies and build the databases, APIs, websites and online stores they depend on.</p>
+  <div class="btns"><a class="b p" href="#cv">View my CV</a><a class="b" href="#contact">Contact me</a><a class="b" href="https://www.linkedin.com/in/joseph-edwin-agbo">LinkedIn</a></div>
+ </div>
+ <div class="pic"><img src="photo.jpg" alt="Joseph Edwin Agbo"><div class="chipq"><b>Based in Doha</b>Valid Qatar ID</div></div>
+</div>
+<div class="stats">
+ <div class="st"><b>8+</b><span>Years in IT</span></div>
+ <div class="st"><b>1</b><span>Published novel</span></div>
+ <div class="st"><b>8</b><span>Projects built</span></div>
+ <div class="st"><b>3.63</b><span>CGPA, BSc IT</span></div>
+</div>
+</div></header>
+
+<style>
+.sec{padding:44px 0}
+.sec.alt{background:#0d1424;border-block:1px solid var(--line)}
+.kick{color:var(--blue2);font-weight:600;font-size:15px}
+.sec h2{font-size:clamp(26px,3.4vw,34px);font-weight:800;margin-top:4px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
+.card h3{font-size:18px;font-weight:700}
+.card p{margin:10px 0 0;color:#c7d1e2}
+.g2{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;padding:5px 11px;border-radius:8px;background:var(--panel2);border:1px solid var(--line);white-space:nowrap}
+.sg{display:grid;gap:16px;margin-top:14px}
+.sg b{display:block;font-size:14px;margin-bottom:7px;color:var(--soft);font-weight:600}
+.prof{list-style:none;padding:0;margin:12px 0 0}
+.prof li{padding:10px 0;border-top:1px solid var(--line);display:flex;gap:12px;align-items:baseline}
+.prof li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--blue);flex:none;transform:translateY(-2px)}
+@media(max-width:860px){.g2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="about"><div class="wrap">
+<div class="kick">About me</div><h2>Infrastructure, security and code</h2>
+<div class="g2">
+ <div class="card">
+  <h3>Profile</h3>
+  <p>I manage the complete IT environment of Q360 Solutions, Noble Services Qatar and Active8: servers, routers, firewalls, Wi-Fi, user accounts and day-to-day support. Alongside that I design and build software, from secure REST APIs and databases to company websites and payment-integrated online stores.</p>
+  <p>I hold a BSc in Information Technology (Second Class Upper), Certified Ethical Hacker (CEH v12) training and a published study on web application security, and I am applying for a fully funded Master's in Cybersecurity in Europe.</p>
+  <h3 style="margin-top:22px">Professions</h3>
+  <ul class="prof"><li>IT Administrator / System and Network Administrator</li><li>Backend and Web Developer</li><li>Cybersecurity: vulnerability assessment and penetration testing</li><li>IT Support</li><li>Author of <em>The Symbol of Money</em> and founder of the Take A Rest clothing brand</li></ul>
+ </div>
+ <div class="card"><h3>Skills</h3><div class="sg" id="skills"></div></div>
+</div>
+</div></section>
+
+<style>
+.tl{margin-top:24px;position:relative;padding-left:28px}
+.tl::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.job{position:relative;margin-bottom:16px}
+.job::before{content:"";position:absolute;left:-27px;top:26px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--blue)}
+.jh{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 14px;align-items:baseline}
+.dt{font-size:14px;color:var(--blue2);font-weight:600;white-space:nowrap}
+.co{color:var(--soft)!important;margin:4px 0 0!important;font-size:15px}
+.tag{font-size:12px;font-weight:600;color:var(--soft);border:1px solid var(--line);border-radius:6px;padding:1px 7px;margin-left:8px;white-space:nowrap}
+.job ul{margin:10px 0 0;padding-left:1.1em;color:#c7d1e2}
+.job li{margin:4px 0}
+</style>
+<section class="sec alt" id="experience"><div class="wrap">
+<div class="kick">Career</div><h2>Work experience</h2>
+<div class="tl" id="jobs"></div>
+</div></section>
+
+<style>
+.c3{display:grid;grid-template-columns:repeat(auto-fit,minmax(17em,1fr));gap:16px;margin-top:22px}
+.pj{display:flex;flex-direction:column}
+.badge{align-self:flex-start;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;margin-bottom:12px}
+.ok{background:rgba(34,197,94,.14);color:#4ade80}.go{background:rgba(245,158,11,.14);color:#fbbf24}.bl{background:rgba(59,130,246,.16);color:var(--blue2)}
+.pj .chips{margin-top:auto;padding-top:16px}
+</style>
+<section class="sec" id="projects"><div class="wrap">
+<div class="kick">Portfolio</div><h2>Projects I have built</h2>
+<div class="c3" id="plist"></div>
+<h3 style="font-size:20px;margin-top:34px">Work evidence</h3>
+<p style="color:var(--soft);margin:6px 0 0">Screenshots from live systems I built. Sensitive details are hidden. Tap to enlarge.</p>
+<div class="gal" id="work"></div>
+</div></section>
+
+<section class="sec alt" id="research"><div class="wrap">
+<div class="kick">Research</div><h2>Research and publications</h2>
+<div class="g2">
+ <div class="card">
+  <span class="badge ok">Published · Zenodo, 2026</span>
+  <h3>Simulation of Vulnerability Assessment and Penetration Testing (VAPT) for Identifying Exploitation Techniques in Web Applications</h3>
+  <p>A simulated lab analysing SQL injection, cross-site scripting and authentication weaknesses using automated scanners, exploitation frameworks and manual testing, with an evaluation of mitigations.</p>
+  <p><a href="https://doi.org/10.5281/zenodo.20032508">doi.org/10.5281/zenodo.20032508</a></p>
+ </div>
+ <div class="card">
+  <span class="badge go">In progress</span>
+  <h3>Peer-reviewed journal submission</h3>
+  <p>Preparing the VAPT study for submission to the Journal of Cybersecurity Education, Research and Practice (JCERP).</p>
+ </div>
+</div>
+</div></section>
+
+<style>
+.bk{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:28px;margin-top:22px;align-items:start}
+.cov{padding:0;border:0;background:none;cursor:zoom-in;border-radius:10px;box-shadow:0 20px 50px rgba(0,0,0,.55)}
+.cov img{width:100%;height:auto!important;object-fit:contain!important;border-radius:10px;background:none!important}
+.cov:focus-visible{outline:3px solid var(--blue2);outline-offset:4px}
+.bk h3{font-size:clamp(24px,3vw,30px);font-weight:800}
+.logl{font-size:18px;color:#f3d68a;font-style:italic;margin:12px 0 0!important}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.facts span{font-size:13px;padding:5px 11px;border-radius:8px;background:var(--panel2);border:1px solid var(--line)}
+.next{display:grid;grid-template-columns:repeat(auto-fit,minmax(18em,1fr));gap:16px;margin-top:22px}
+.mini{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:start}
+.cv2{padding:0!important;border:0!important;background:none!important;border-radius:6px;box-shadow:0 10px 24px rgba(0,0,0,.45)}
+.cv2 img{height:auto!important;object-fit:contain!important;border-radius:6px;background:none!important}
+.mini{grid-template-columns:220px minmax(0,1fr)!important}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-content:start}
+.pair .cv2 span{text-align:center;font-size:12px;color:var(--soft);margin-top:6px;display:block}
+.pair .cv2{box-shadow:none}
+.pair .cv2 img{box-shadow:0 10px 24px rgba(0,0,0,.45)}
+.bk{grid-template-columns:minmax(0,420px) minmax(0,1fr)!important}
+@media(max-width:760px){.bk{grid-template-columns:minmax(0,1fr)!important}.mini{grid-template-columns:minmax(0,1fr)!important}.pair{max-width:320px}}
+.tc{aspect-ratio:2/3;border-radius:6px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;font-weight:800;font-size:13px;line-height:1.2;color:#fff;box-shadow:0 10px 24px rgba(0,0,0,.45)}
+.tc.r{background:linear-gradient(160deg,#1e3a5f,#0b1220)}
+.tc.v{background:linear-gradient(160deg,#2b2b2b,#000);color:#d9d9d9}
+.series{margin:10px 0 0;color:var(--soft)}
+@media(max-width:760px){.bk{grid-template-columns:minmax(0,1fr)}.cov{max-width:240px}}
+</style>
+<section class="sec" id="books"><div class="wrap">
+<div class="kick">Writing</div><h2>Books</h2>
+<p class="series">A linked trilogy about a generation caught in the chase for money, status and the "soft life" in contemporary Nigeria, and what that chase costs.</p>
+<div class="bk">
+ <div class="pair"><button class="th cv2" data-src="img/book-symbol-front.jpg" data-t="The Symbol of Money – front cover"><img src="img/book-symbol-front.jpg" alt="The Symbol of Money – front cover"><span>Front</span></button><button class="th cv2" data-src="img/book-symbol-back.jpg" data-t="The Symbol of Money – back cover"><img src="img/book-symbol-back.jpg" alt="The Symbol of Money – back cover"><span>Back</span></button></div>
+ <div>
+  <span class="badge ok">Published · Book 1</span>
+  <h3>The Symbol of Money</h3>
+  <p class="logl">"What is a man worth, if he has no money?"</p>
+  <p>In the Nigeria of right now, a university student watches the people he loves vanish one by one into the chase for money, until the day the chase takes the one person he never saw coming.</p>
+  <p>Dube arrives at a private university and shares Room 214 with six others, including the calm, gentle Kena. Over several years he watches his generation chase money through fraud, ritual and the "soft life". When Kena dies quietly during his service year, Dube is forced to reckon with what they were all chasing, and learns to see life "with different eyes."</p>
+  <div class="facts"><span>Literary novel</span><span>10 chapters + Author's Note</span><span>Self-published on Amazon KDP</span><span>eBook and paperback</span><span>ISBN 9798140328542</span></div>
+ </div>
+</div>
+<div class="next">
+ <div class="card mini"><div class="pair"><button class="th cv2" data-src="img/book-void-front.jpg" data-t="The Void – front cover"><img src="img/book-void-front.jpg" alt="The Void – front cover"><span>Front</span></button><button class="th cv2" data-src="img/book-void-back.jpg" data-t="The Void – back cover"><img src="img/book-void-back.jpg" alt="The Void – back cover"><span>Back</span></button></div><div><span class="badge go">Book 2 · Writing now</span><h3>The Void</h3><p class="logl" style="font-size:16px">"You can have it all, and still have nothing."</p><p>He built the house they told him to build. There was no one in it. The money came, the name came, the big house in the village came, and still, in the silence, there was a hole nothing could fill: the emptiness the symbol was always hiding.</p></div></div>
+ <div class="card mini"><div class="pair"><button class="th cv2" data-src="img/book-rest-front.jpg" data-t="Take A Rest – front cover"><img src="img/book-rest-front.jpg" alt="Take A Rest – front cover"><span>Front</span></button><button class="th cv2" data-src="img/book-rest-back.jpg" data-t="Take A Rest – back cover"><img src="img/book-rest-back.jpg" alt="Take A Rest – back cover"><span>Back</span></button></div><div><span class="badge bl">Book 3 · Planned</span><h3>Take A Rest</h3><p class="logl" style="font-size:16px">"Everybody is running. Nobody knows where to."</p><p>In a city that never stops, one young man sits down in the middle of the noise and does the unthinkable: nothing. A quiet rebellion against a generation that mistook motion for meaning. Also the name of the author's clothing brand.</p></div></div>
+</div>
+</div></section>
+
+<style>
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th{text-align:left;font-size:13px;color:var(--soft);font-weight:600;padding:10px 12px;border-bottom:1px solid var(--line)}
+.tbl td{padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl tr:last-child td{border-bottom:0}
+@media(max-width:640px){.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0;display:flex;justify-content:space-between;gap:12px}.stack td::before{content:attr(data-l);color:var(--soft);font-size:13px;flex:none}}
+</style>
+<section class="sec" id="scholarships"><div class="wrap">
+<div class="kick">Education goals</div><h2>Scholarships</h2>
+<div class="card" style="margin-top:22px"><table class="tbl stack"><thead><tr><th>Programme</th><th>Field</th><th>Status</th></tr></thead><tbody id="sch"></tbody></table></div>
+</div></section>
+
+<style>
+.e2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:22px}
+.ed{padding:12px 0;border-top:1px solid var(--line)}
+.ed:first-of-type{border-top:0}
+.ed b{display:block}
+.ed span{color:var(--soft);font-size:15px}
+.cl{list-style:none;padding:0;margin:8px 0 0}
+.cl li{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-top:1px solid var(--line)}
+.cl li:first-child{border-top:0}
+.cl li span:last-child{color:var(--soft);white-space:nowrap}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:16px;margin-top:18px}
+.th{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px;cursor:zoom-in;text-align:left;color:var(--ink);font:inherit}
+.th:hover,.th:focus-visible{border-color:var(--blue);outline:none}
+.th img{width:100%;height:190px;object-fit:cover;object-position:top;border-radius:8px;background:#fff}
+.th span{display:block;font-size:14px;font-weight:600;margin-top:10px}
+.th small{color:var(--soft);font-size:13px}
+@media(max-width:860px){.e2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec alt" id="certificates"><div class="wrap">
+<div class="kick">Credentials</div><h2>Education and certificates</h2>
+<div class="e2">
+ <div class="card"><h3>Education</h3>
+  <div class="ed"><b>BSc Information Technology</b><span>Bingham University, Karu, Nigeria · Second Class Upper, CGPA 3.63 / 4.00</span></div>
+  <div class="ed"><b>Diploma in Information Technology Management</b><span>Alison (online) · completed with 85%</span></div>
+  <div class="ed"><b>Diploma in C# Programming</b><span>Alison (online)</span></div>
+ </div>
+ <div class="card"><h3>Certifications and training</h3><ul class="cl" id="certs"></ul></div>
+</div>
+<div class="gal" id="gal"></div>
+</div></section>
+
+<style>
+.cvw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px}
+.cvw .th img{height:auto;aspect-ratio:210/297;object-fit:contain}
+@media(max-width:640px){.cvw{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="cv"><div class="wrap">
+<div class="kick">Résumé</div><h2>My CV</h2>
+<p style="color:var(--soft);margin:8px 0 0">Tap a page to view it full size. For a PDF copy, contact me and I will send it right away.</p>
+<div class="cvw" id="cvw"></div>
+</div></section>
+
+<style>
+.ct{background:linear-gradient(120deg,#0f2a5c,#1d4ed8);border-radius:18px;padding:34px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;margin-top:22px}
+.ct h3{font-size:clamp(22px,3vw,30px);font-weight:800}
+.ct p{margin:10px 0 0;color:#dbe6ff}
+.rows{display:grid;gap:10px}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 12px;background:rgba(255,255,255,.1);border-radius:12px;padding:12px 16px}
+.row small{display:block;color:#c9d8ff;font-size:13px}
+.row b{font-size:16px;overflow-wrap:anywhere}
+.row a{color:#fff}
+.cp{min-height:40px;padding:0 14px;border-radius:10px;border:1px solid rgba(255,255,255,.6);background:transparent;color:#fff;font:600 14px Inter,sans-serif;cursor:pointer}
+.cp:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.foot{text-align:center;color:var(--soft);font-size:14px;padding:30px 0 40px;border-top:1px solid var(--line);margin-top:20px}
+@media(max-width:860px){.ct{grid-template-columns:minmax(0,1fr);padding:24px}}
+</style>
+<section class="sec" id="contact"><div class="wrap">
+<div class="kick">Contact</div><h2>Let's work together</h2>
+<div class="ct">
+ <div><h3>Open to new roles in Qatar</h3><p>IT Administrator, System and Network Administrator, IT Support and backend developer roles. Available to start quickly.</p></div>
+ <div class="rows">
+  <div class="row"><div><small>Phone / WhatsApp</small><b>+974 7443 1967</b></div><button class="cp" data-v="+974 7443 1967">Copy</button></div>
+  <div class="row"><div><small>Email</small><b>agbo0225@gmail.com</b></div><button class="cp" data-v="agbo0225@gmail.com">Copy</button></div>
+  <div class="row"><div><small>LinkedIn</small><b><a href="https://www.linkedin.com/in/joseph-edwin-agbo">linkedin.com/in/joseph-edwin-agbo</a></b></div></div>
+ </div>
+</div>
+</div></section>
+<div class="foot">© Joseph Edwin Agbo · Doha, Qatar</div>
+
+<style>
+.lb{position:fixed;inset:0;z-index:50;background:rgba(3,6,14,.92);display:none;align-items:center;justify-content:center;padding:56px 16px 16px}
+.lb.on{display:flex}
+.lb img{max-height:100%;max-width:min(1000px,100%);object-fit:contain;border-radius:8px;background:#fff}
+.lbx{position:absolute;top:10px;right:14px;min-width:44px;min-height:44px;border-radius:10px;border:1px solid #3a4a6b;background:#111a2c;color:#fff;font:600 15px Inter,sans-serif;cursor:pointer}
+.lbt{position:absolute;top:18px;left:18px;right:80px;color:#c7d1e2;font-size:14px}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><div class="lbt" id="lbt"></div><button class="lbx" id="lbx">Close</button><img id="lbi" alt=""></div>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const chips=a=>`<div class="chips">${a.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`;
+document.getElementById('skills').innerHTML=[['Systems and networks',['Windows','Linux','Servers','Routers','Firewalls','LAN/WAN','Wi-Fi','TCP/IP','Backups','Patching']],['Security',['Vulnerability assessment','Penetration testing','Hardening','Access control','Phishing awareness']],['Development',['Python','FastAPI','REST APIs','JWT/OAuth2','JavaScript','HTML','CSS','C#','PyTest']],['Data and tools',['MySQL','PostgreSQL','SQL','Docker','Git','Payment gateway APIs']]].map(([h,a])=>`<div><b>${esc(h)}</b>${chips(a)}</div>`).join('');
+
+const jobs=[
+ ['May 2026 – Present','Part-time','Backend Developer & IT Administrator','Mwajumaqatar.com · Doha',['Build Python/FastAPI microservices and REST APIs secured with JWT, OAuth2 and rate limiting','Manage MySQL and PostgreSQL databases','Containerise services with Docker, write PyTest suites and run vulnerability assessments']],
+ ['Mar 2026 – Present','Full-time','IT Administrator & Developer','Q360 Solutions, Noble Services Qatar & Active8 · Doha',['Manage the full IT and network architecture of three companies: routers, firewalls, Wi-Fi, servers, connectivity and user accounts','Resolve incidents and support users; secure systems through access control, patching, backups and monitoring','Developed a staff database application (Q360), business software, a company website (Noble Services) and online stores with payment integration (Active8)']],
+ ['Jan 2026 – Present','Part-time','IT Administrator','Almonedy Services Qatar · Doha',['Manage IT systems, network security and backend services','Develop web applications with Python backends']],
+ ['Dec 2024 – Apr 2026','','IT Administrator / Office Administrator','Aldehreez Manpower · Doha',['Hardened servers and workstations; performed security testing and vulnerability scans','Designed and delivered phishing and security awareness training','Managed the website, online portal, user accounts and the database of candidate, visa and payroll records']],
+ ['Mar 2023 – Dec 2023','','IT Administrator','Big Neo Tech · Doha',['Administered IT systems, networks and servers with 99%+ uptime through monitoring, backup verification and security audits']],
+ ['Jan 2022 – Feb 2023','','IT Administrator','Q360 Solutions · Doha',['Managed servers and REST API services','Introduced Git version control and Docker-based deployments']],
+ ['Mar 2018 – Dec 2021','','IT Developer / Software Engineer','Tech Hub · Doha',['Developed websites and web applications for clients','Built and maintained databases','Provided IT support and fixed software issues']]
+];
+document.getElementById('jobs').innerHTML=jobs.map(([d,t,r,c,b])=>`<div class="job card"><div class="jh"><h3>${esc(r)}${t?`<span class="tag">${esc(t)}</span>`:''}</h3><span class="dt">${esc(d)}</span></div><p class="co">${esc(c)}</p><ul>${b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+
+document.getElementById('plist').innerHTML=[
+ ['go','In progress','Cloud shared folder platform','A cloud-based platform for teams to store, share and manage files securely, with user accounts and access permissions.',['Cloud','Access control','Security']],
+ ['ok','Delivered','Online stores with payment integration','E-commerce stores for Active8 with integrated payment gateway APIs.',['Web','Payment APIs','JavaScript']],
+ ['ok','Live · production','HR Portal – Noble Services & Q360','People, payroll and contracts in one place for two companies: staff records and documents, attendance and payroll, leave, tickets and settlements. Role-based access with every sign-in logged; backend on Supabase (PostgreSQL).',['Supabase','PostgreSQL','Auth','Web app']],
+ ['ok','Live','Staff Portal – Aldehreez Manpower','Staff web app built on Firebase, using Firestore for data and Firebase Authentication for secure sign-in.',['Firebase','Firestore','Authentication']],
+ ['ok','Delivered','Staff database application','A staff database system for Q360 Solutions to manage employee records.',['Database','SQL','Backend']],
+ ['ok','Delivered','Company websites','Business websites including Noble Services Qatar and the Aldehreez Manpower portal.',['HTML/CSS','JavaScript','Hosting']],
+ ['ok','Delivered','Microservices and REST APIs','Secure FastAPI services with JWT/OAuth2, rate limiting, Docker and automated tests for Mwajumaqatar.com.',['Python','FastAPI','Docker','PostgreSQL']],
+ ['bl','Research lab','VAPT simulation lab','A web application security test lab used for the published VAPT study.',['Pen testing','OWASP','Security']]
+].map(([k,s,h,p,t])=>`<div class="card pj"><span class="badge ${k}">${esc(s)}</span><h3>${esc(h)}</h3><p>${esc(p)}</p>${chips(t)}</div>`).join('');
+
+document.getElementById('sch').innerHTML=[['CYBERSURE – Erasmus Mundus Joint Master (NTNU, Norway, with DTU, KTH, Aalto, Tartu, EURECOM, TU Graz)','Cybersecurity and Assurance','go','Applied · under consideration'],['CYBERUS – Erasmus Mundus Joint Master','Cybersecurity','bl','Planning to apply']].map(([a,b,k,c])=>`<tr><td data-l="Programme"><b>${esc(a)}</b></td><td data-l="Field">${esc(b)}</td><td data-l="Status"><span class="badge ${k}" style="margin:0">${esc(c)}</span></td></tr>`).join('');
+
+document.getElementById('certs').innerHTML=[['Certified Ethical Hacker (CEH v12) training – EC-Council / Aptech Qatar','2024'],['Introduction to Cyber Security – TryHackMe','2024'],['PMP Project Management: Fundamental Concepts – Alison','2024'],['Diploma in Ethical Hacking – Alison','2026'],['Understanding Research Methods – Alison','2026']].map(([a,b])=>`<li><span>${esc(a)}</span><span>${esc(b)}</span></li>`).join('');
+
+const gal=[['img/result-bingham.jpg','BSc IT – Final results','Bingham University · CGPA 3.63, Second Class Upper'],['img/cert-ceh-aptech.jpg','CEH v12 – Certificate of Completion','Aptech Qatar, July 2024'],['img/cert-ceh-ec.jpg','CEH v12 – Certificate of Attendance','EC-Council, August 2024'],['img/cert-alison-itm.jpg','Diploma in IT Management','Alison, 85%'],['img/cert-thm.jpg','Introduction to Cyber Security','TryHackMe, 2024']];
+const th=([s,t,d])=>`<button class="th" data-src="${esc(s)}" data-t="${esc(t)}"><img src="${esc(s)}" alt="${esc(t)}" loading="lazy"><span>${esc(t)}</span><small>${esc(d)}</small></button>`;
+document.getElementById('gal').innerHTML=gal.map(th).join('');
+document.getElementById('work').innerHTML=[['img/work-hr-login.jpg','HR Portal – sign-in screen','Multi-company, role-based access'],['img/work-hr-supabase.jpg','HR Portal – Supabase backend','Production database, healthy status'],['img/work-staff-firebase.jpg','Staff Portal – Firebase project','Firestore and Authentication']].map(th).join('');
+document.getElementById('cvw').innerHTML=[['img/cv-1.jpg','CV – page 1','Profile, education, research, experience'],['img/cv-2.jpg','CV – page 2','Experience, certifications, skills, references']].map(th).join('');
+
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbt=document.getElementById('lbt');
+const close=()=>{lb.classList.remove('on');lbi.src=''};
+document.addEventListener('click',e=>{const b=e.target.closest('.th');if(b){lbi.src=b.dataset.src;lbi.alt=b.dataset.t;lbt.textContent=b.dataset.t;lb.classList.add('on');document.getElementById('lbx').focus()}});
+document.getElementById('lbx').addEventListener('click',close);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+
+for(const b of document.querySelectorAll('.cp')){b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.v);b.textContent='Copied'}catch(e){b.textContent='Select to copy'}setTimeout(()=>{b.textContent='Copy'},1800)})}
+}
+</script>
+</body>
+</html>
