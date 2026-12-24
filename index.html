@@ -12,7 +12,7 @@
    COLOUR near-black navy #0a0f1c ground, panels #111a2c, ink #e7ecf5, one blue #3b82f6
    TYPE Inter throughout
    LAYOUT laptop: sticky nav, two-column hero, card grids; phone: single column */
-:root{color-scheme:dark;--bg:#0a0f1c;--panel:#111a2c;--panel2:#16213a;--ink:#e7ecf5;--soft:#9aa8bf;--line:#1f2b45;--blue:#3b82f6;--blue2:#60a5fa}
+:root{color-scheme:dark;--bg:#0d1117;--panel:#111821;--panel2:#161f2b;--ink:#e6edf3;--soft:#8b98a9;--line:#232c38;--blue:#3b82f6;--blue2:#60a5fa}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:76px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
@@ -32,22 +32,165 @@ img{max-width:100%;display:block}
 .cs .steps span{font-size:13px;padding:5px 10px;border-radius:8px;background:var(--panel2);border:1px solid var(--line)}
 .cs .steps span.m{border-color:#f59e0b;color:#fbbf24}
 @media(max-width:860px){.cs .facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.br{background:#0b0a09;border-top:1px solid #2a2622;border-bottom:1px solid #2a2622}
+.br .kick{color:#c9a66b}
+.br h2 .it,.br .q{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic}
+.br .bhero{display:grid;grid-template-columns:220px minmax(0,1fr);gap:34px;align-items:center;margin-top:24px}
+.br .bhero img{width:100%;height:auto;filter:drop-shadow(0 12px 30px rgba(224,120,47,.25))}
+.br .q{font-size:30px;color:#efe8dc;line-height:1.25;margin:0}
+.br .short{color:#c9a66b;font-size:13px;letter-spacing:.2em;text-transform:uppercase;margin:10px 0 0}
+.br .story{color:#b8afa2;margin:16px 0 0;max-width:720px}
+.br .sw{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.br .sw span{display:flex;align-items:center;gap:8px;font-size:12px;color:#b8afa2;font-family:ui-monospace,monospace}
+.br .sw i{width:22px;height:22px;border-radius:6px;border:1px solid #2a2622;display:inline-block}
+.br .card{background:#141210;border-color:#2a2622}
+.br .th{background:#141210;border-color:#2a2622}.br .th img{background:#141210}
+#tarst{grid-template-columns:repeat(auto-fill,minmax(220px,260px))}
+#tarst .th img{object-position:top}
+@media(max-width:760px){.br .bhero{grid-template-columns:minmax(0,1fr)}.br .bhero img{max-width:180px}.br .q{font-size:24px}}
+.next{grid-template-columns:minmax(0,1fr)!important}
+.mini{grid-template-columns:minmax(0,300px) minmax(0,1fr)!important;gap:26px}
+@media(max-width:640px){.mini{grid-template-columns:minmax(0,1fr)!important}}
+.menu a.mob{display:none}@media(max-width:1440px){.menu a.mob{display:block}}
+.fh{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.more{color:var(--blue2);text-decoration:none;font-weight:600;font-size:15px}
+.more:hover{text-decoration:underline}
+.fg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.fc{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
+.fc:hover{border-color:var(--blue);transform:translateY(-2px)}
+.fc img{width:100%;height:170px;object-fit:cover;object-position:top;background:#fff;border-bottom:1px solid var(--line)}
+.fc>div{padding:18px 20px 22px}
+.fc h3{font-size:18px;font-weight:700}
+.fc p{margin:8px 0 0;color:#c7d1e2;font-size:15px}
+@media(max-width:900px){.fg{grid-template-columns:minmax(0,1fr)}}
+[data-pg][hidden]{display:none!important}
+main.pgwrap{min-height:calc(100vh - 140px)}
+.phs{padding:26px 0 8px}
+.ph{display:flex;align-items:center;gap:14px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.phi{width:46px;height:46px;border-radius:12px;background:var(--panel2);border:1px solid var(--line);display:grid;place-items:center;color:var(--blue2);flex:none}
+.phi svg{width:22px;height:22px}
+.pht{min-width:0}
+.pht h1{font-size:21px;font-weight:700;margin:0;line-height:1.2}
+.pht p{margin:3px 0 0;color:var(--soft);font-size:14px}
+.phr{margin-left:auto;display:flex;align-items:center;gap:10px}
+.pill{font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:#0b1016;white-space:nowrap}
+.pill:hover{border-color:var(--blue)}
+.kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:22px}
+.k{position:relative;background:#0f141b;border:1px solid var(--line);border-radius:12px;padding:18px 20px 18px 24px;overflow:hidden}
+.k::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px}
+.k.a1::before{background:#22d3ee}.k.a2::before{background:#3b82f6}.k.a3::before{background:#34d399}.k.a4::before{background:#94a3b8}
+.k span{display:block;font-size:14px;font-weight:600;color:#c9d3df}
+.k b{display:block;font-size:26px;font-weight:800;margin-top:10px;line-height:1.1;color:#fff}
+.k small{display:block;font-size:14px;color:var(--soft);margin-top:8px}
+.phs+.sec{padding-top:26px}
+.hero .kp{margin-top:40px}
+@media(max-width:900px){.kp{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.ph{flex-wrap:wrap}.phr{margin-left:60px}.kp{grid-template-columns:minmax(0,1fr)}}
+.sec.alt{background:transparent!important;border-block:0!important}
+.phs+.sec>.wrap>.kick:first-child,.phs+.sec>.wrap>.kick:first-child+h2{display:none}
+.pic{width:min(280px,100%)!important}
+a.k{display:block;text-decoration:none;color:inherit;cursor:pointer;transition:border-color .15s,transform .15s,background .15s}
+a.k:hover,a.k:focus-visible{border-color:#3b82f6;background:#121a24;transform:translateY(-2px);outline:none}
+.ka{position:absolute;top:16px;right:16px;font-style:normal;color:var(--soft);font-size:16px;opacity:.5;transition:opacity .15s,transform .15s}
+a.k:hover .ka{opacity:1;color:#60a5fa;transform:translateX(3px)}
+.tw{overflow-x:auto;margin-top:12px;border:1px solid var(--line);border-radius:12px}
+table.dl{width:100%;border-collapse:collapse;font-size:14px;min-width:620px}
+table.dl th{text-align:left;font-weight:600;color:var(--soft);background:#0f141b;padding:10px 14px;border-bottom:1px solid var(--line)}
+table.dl td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top;color:#c7d1e2}
+table.dl tr:last-child td{border-bottom:0}
+table.dl td:first-child{white-space:nowrap;color:#fff;font-weight:600}
+.ts ol{margin:10px 0 0;padding-left:20px;color:#c7d1e2;font-size:15px}.ts li{margin:4px 0}
+.ts p{margin:12px 0 0;color:#c7d1e2;font-size:15px}
+.vi{max-width:900px}.vi h3{font-size:20px}.vi p{color:#c7d1e2;margin:8px 0 0}
+#tarst,#v2021{margin-top:18px}
+#v2021{grid-template-columns:repeat(auto-fill,minmax(220px,260px))}
+#v2021 .th img{height:300px;object-fit:cover;object-position:center 25%}
+#kv .th img{object-position:center 30%}
+.logo .av{width:34px;height:34px;border-radius:50%;object-fit:cover;border:2px solid #3b82f6;flex:none}
+.lockbox{max-width:460px;margin:10px auto;text-align:center;padding:36px 28px}
+.padlock{width:72px;height:72px;margin:0 auto 14px;border-radius:20px;background:var(--panel2);border:1px solid var(--line);display:grid;place-items:center;color:#fbbf24}
+.padlock svg{width:36px;height:36px}
+.lockbox h3{font-size:20px;margin:0}.lockbox p{color:var(--soft);margin:8px 0 18px}
+#vform{display:flex;gap:8px}
+#vform input{flex:1;min-width:0;background:#0b1016;border:1px solid var(--line);border-radius:10px;padding:11px 14px;color:var(--ink);font:inherit;font-size:16px;letter-spacing:.2em;text-align:center}
+#vform input:focus{outline:none;border-color:#3b82f6}
+#vform button,#vlock{background:#3b82f6;color:#fff;border:0;border-radius:10px;padding:11px 18px;font:inherit;font-weight:600;cursor:pointer}
+#vlock{background:transparent;border:1px solid var(--line);color:var(--soft)}
+#vmsg{display:block;min-height:20px;margin-top:10px;color:#f87171}
+.relock{text-align:center;margin-top:22px}
+.vg{grid-template-columns:repeat(auto-fill,minmax(220px,260px));margin-top:18px}
+.v21{grid-template-columns:minmax(220px,260px)!important}.v21 .th img{height:300px;object-fit:cover;object-position:center 25%}
+.rels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}
+.rel{display:flex;gap:18px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;align-items:center}
+.rel img{width:120px;height:120px;object-fit:cover;border-radius:10px;flex:none}
+.rel h3{font-size:19px;margin:0}.rel p{color:var(--soft);margin:4px 0 10px}
+.tl2{margin-top:18px;border-left:2px solid var(--line);padding-left:20px;display:grid;gap:16px}
+.ti{position:relative}.ti::before{content:"";position:absolute;left:-27px;top:5px;width:12px;height:12px;border-radius:50%;background:#f59e0b;border:2px solid var(--bg)}
+.ti.done::before{background:#34d399}
+.ti b{display:block;color:#fff}.ti span{color:#c7d1e2}
+#kvs .th img{object-position:top}
+@media(max-width:760px){.rels{grid-template-columns:minmax(0,1fr)}}
+.mems{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.mem{display:flex;gap:14px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.mem>b{flex:none;min-width:64px;height:48px;padding:0 10px;border-radius:10px;display:grid;place-items:center;background:rgba(59,130,246,.15);color:#93c5fd;font-size:14px;letter-spacing:.04em}
+.mem h3{font-size:15px;margin:0;line-height:1.3}.mem p{margin:4px 0 0;color:var(--soft);font-size:14px}
+@media(max-width:900px){.mems{grid-template-columns:minmax(0,1fr)}}
+.buy{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.bb{display:flex;flex-direction:column;text-decoration:none;padding:10px 16px;border-radius:10px;background:#f59e0b;color:#111;min-width:170px}
+.bb b{font-size:15px}.bb span{font-size:13px;opacity:.85}
+.bb.k{background:transparent;border:1px solid #f59e0b;color:#fbbf24}
+.bb:hover{filter:brightness(1.08)}
+.sites{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
+.site{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:border-color .15s,transform .15s}
+.site:hover{border-color:#3b82f6;transform:translateY(-2px)}
+.site img{width:100%;height:210px;object-fit:cover;object-position:top;border-bottom:1px solid var(--line)}
+.site>div{padding:16px 18px 18px}.site h3{font-size:18px;margin:8px 0 0}.site p{color:#c7d1e2;font-size:14px;margin:6px 0 10px}
+.site b{color:#60a5fa;font-size:14px}
+@media(max-width:900px){.sites{grid-template-columns:minmax(0,1fr)}}
+.songs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin-top:20px}
+.song{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px}
+.song img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;display:block}
+.song b{display:block;margin-top:10px;font-size:15px}.song span{display:block;color:var(--soft);font-size:13px;margin-top:2px}
+.plats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.plats div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.plats b{display:block;font-size:16px}.plats span{color:#34d399;font-size:13px}.plats em{display:block;font-style:normal;color:#c7d1e2;font-size:14px;margin-top:6px}
+@media(max-width:760px){.plats{grid-template-columns:minmax(0,1fr)}}
+.vvid{display:block;width:100%;max-width:360px;margin-top:18px;border-radius:12px;border:1px solid var(--line);background:#000}
+.vdoha .th img{height:260px;object-fit:cover}
+.vchat .th img{height:340px;object-fit:cover;object-position:top}
 </style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap">
 </head>
 <body>
 
 <style>
-.nav{position:sticky;top:0;z-index:20;background:rgba(10,15,28,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;min-height:62px;padding-block:8px}
-.logo{font-weight:800;font-size:18px;color:var(--ink);text-decoration:none;margin-right:auto}
+
+.nav{position:sticky;top:0;z-index:20;background:rgba(10,15,28,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:28px;height:72px;max-width:1480px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;color:var(--ink);text-decoration:none;margin-right:auto;white-space:nowrap}
 .logo span{color:var(--blue)}
-.menu{display:flex;flex-wrap:wrap;gap:2px 18px}
-.menu a{color:var(--soft);text-decoration:none;font-size:15px;font-weight:500;padding:6px 0}
-.menu a:hover,.menu a:focus-visible{color:#fff}
+.logo i{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,#3b82f6,#1d4ed8);display:grid;place-items:center;font-style:normal;font-size:13px;color:#fff;letter-spacing:.02em}
+.menu{display:flex;align-items:center;gap:4px;padding:5px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.02)}
+.menu a{color:var(--soft);text-decoration:none;font-size:14px;font-weight:500;letter-spacing:.01em;padding:8px 15px;border-radius:999px;white-space:nowrap;transition:color .15s,background .15s}
+.menu a:hover,.menu a:focus-visible{color:#fff;background:rgba(255,255,255,.06)}
+.menu a.on{color:#fff;background:rgba(59,130,246,.18)}
+.navcta{white-space:nowrap;text-decoration:none;font-size:14px;font-weight:600;color:#fff;background:var(--blue);padding:10px 20px;border-radius:999px}
+.navcta:hover{background:#2563eb}
+.burger{display:none;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:transparent;color:#fff;cursor:pointer;font-size:18px}
+@media(max-width:1440px){
+ .burger{display:grid;place-items:center}
+ .navcta{display:none}
+ .menu{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;padding:10px 16px 16px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:rgba(10,15,28,.97)}
+ .nav.open .menu{display:flex}
+ .menu a{padding:11px 12px;border-radius:10px;font-size:15px}
+}
 </style>
-<nav class="nav"><div class="wrap">
-<a class="logo" href="#top">Joseph <span>Agbo</span></a>
-<div class="menu"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#books">Books</a><a href="#scholarships">Scholarships</a><a href="#certificates">Certificates</a><a href="#cv">CV</a><a href="#contact">Contact</a></div>
+<nav class="nav" id="nav"><div class="wrap">
+<a class="logo" href="#home"><img class="av" src="avatar.jpg" alt="Joseph Edwin Agbo"><b>Joseph <span>Agbo</span></b></a>
+<div class="menu" id="menu"><a href="#home" data-go="home">Home</a><a href="#experience" data-go="experience">Experience</a><a href="#projects" data-go="projects">Projects</a><a href="#websites" data-go="websites">Websites</a><a href="#research" data-go="research">Research</a><a href="#writing" data-go="writing">Writing & Brand</a><a href="#education" data-go="education">Education</a><a href="#artists" data-go="artists">Artists</a><a href="#vault" data-go="vault">Personal Vault</a><a href="#contact" data-go="contact" class="mob">Contact</a></div>
+<a class="navcta" href="#contact" data-go="contact">Contact me</a>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
 </div></nav>
 
 <style>
@@ -73,24 +216,28 @@ img{max-width:100%;display:block}
 .st span{color:var(--soft);font-size:14px}
 @media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}.pic{order:-1;width:min(240px,70%)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<header class="hero" id="top"><div class="wrap">
+<header class="hero" id="top" data-pg="home"><div class="wrap">
 <div class="hgrid">
  <div>
   <div class="hi">Hello, I'm</div>
   <h1>Joseph Edwin Agbo</h1>
   <p class="role">IT Administrator · Backend Developer · Cybersecurity · Author</p>
-  <p class="intro">IT professional in Doha with 8+ years of hands-on experience. I run IT, networks and security for three companies and build the databases, APIs, websites and online stores they depend on.</p>
+  <p class="intro">IT professional in Doha with 8+ years of hands-on experience. I am currently the IT Administrator for three Al Thani-owned companies in Qatar (Noble Services Qatar, Q360 Solutions and Active8), running their IT, networks and security, and I build the databases, APIs, websites and online stores they depend on.</p>
   <div class="btns"><a class="b p" href="#cv">View my CV</a><a class="b" href="#contact">Contact me</a><a class="b" href="https://www.linkedin.com/in/joseph-edwin-agbo">LinkedIn</a></div>
  </div>
  <div class="pic"><img src="photo.jpg" alt="Joseph Edwin Agbo"><div class="chipq"><b>Based in Doha</b>Valid Qatar ID</div></div>
 </div>
-<div class="stats">
- <div class="st"><b>8+</b><span>Years in IT</span></div>
- <div class="st"><b>1</b><span>Published novel</span></div>
- <div class="st"><b>8</b><span>Projects built</span></div>
- <div class="st"><b>3.63</b><span>CGPA, BSc IT</span></div>
-</div>
+<div class="kp"><a class="k a1" href="#experience"><span>Experience</span><b>8+</b><small>Years in IT</small><i class="ka">→</i></a><a class="k a2" href="#books"><span>Published</span><b>1</b><small>Novel on Amazon</small><i class="ka">→</i></a><a class="k a3" href="#projects"><span>Projects</span><b>10</b><small>Built and delivered</small><i class="ka">→</i></a><a class="k a4" href="#certificates"><span>CGPA</span><b>3.63</b><small>BSc IT, Bingham</small><i class="ka">→</i></a></div></div>
 </div></header>
+<section class="sec" id="featured" data-pg="home"><div class="wrap">
+<div class="fh"><div><div class="kick">Highlights</div><h2>Featured work</h2></div><a class="more" href="#projects">See all projects →</a></div>
+<div class="fg">
+ <a class="fc" href="#case-files"><img src="ns-diagram.jpg" alt=""><div><span class="badge ok">Case study · Live</span><h3>Noble Services Cloud System</h3><p>Main Hub, Admin website and IT Tracker, live on the company domain since December 2026, built and run in-house on a QAR 0 budget.</p></div></a>
+ <a class="fc" href="#research"><img src="work-jcerp-review.jpg" alt=""><div><span class="badge ok">Published · Peer reviewer</span><h3>Cybersecurity research</h3><p>Published VAPT study, a journal paper in progress, and peer review for the Journal of Cybersecurity Education, Research and Practice.</p></div></a>
+ <a class="fc" href="#brand"><img src="tar-01.jpg" alt=""><div><span class="badge bl">Founder · Author</span><h3>Take A Rest &amp; The Symbol of Money</h3><p>A published novel, a trilogy in progress, and a clothing brand whose message inspired the third book.</p></div></a>
+</div>
+</div></section>
+
 
 <style>
 .sec{padding:44px 0}
@@ -110,15 +257,15 @@ img{max-width:100%;display:block}
 .prof li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--blue);flex:none;transform:translateY(-2px)}
 @media(max-width:860px){.g2{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="sec" id="about"><div class="wrap">
+<section class="sec" id="about" data-pg="home"><div class="wrap">
 <div class="kick">About me</div><h2>Infrastructure, security and code</h2>
 <div class="g2">
  <div class="card">
   <h3>Profile</h3>
-  <p>I manage the complete IT environment of Q360 Solutions, Noble Services Qatar and Active8: servers, routers, firewalls, Wi-Fi, user accounts and day-to-day support. Alongside that I design and build software, from secure REST APIs and databases to company websites and payment-integrated online stores.</p>
+  <p>I am currently the IT Administrator for three companies owned by the Al Thani family: Noble Services Qatar, Q360 Solutions and Active8. I manage their complete IT environment: servers, routers, firewalls, Wi-Fi, user accounts and day-to-day support. Alongside that I design and build software, from secure REST APIs and databases to company websites and payment-integrated online stores.</p>
   <p>I hold a BSc in Information Technology (Second Class Upper), Certified Ethical Hacker (CEH v12) training and a published study on web application security, and I am applying for a fully funded Master's in Cybersecurity in Europe.</p>
   <h3 style="margin-top:22px">Professions</h3>
-  <ul class="prof"><li>IT Administrator / System and Network Administrator</li><li>Backend and Web Developer</li><li>Cybersecurity: vulnerability assessment and penetration testing</li><li>IT Support</li><li>Author of <em>The Symbol of Money</em> and founder of the Take A Rest clothing brand</li></ul>
+  <ul class="prof"><li>IT Administrator / System and Network Administrator</li><li>Backend and Web Developer</li><li>Cybersecurity: vulnerability assessment and penetration testing</li><li>IT Support</li><li><span>Author of <em>The Symbol of Money</em> and founder of the <a href="#brand" style="color:inherit;text-decoration:underline">Take A Rest</a> clothing brand</span></li></ul>
  </div>
  <div class="card"><h3>Skills</h3><div class="sg" id="skills"></div></div>
 </div>
@@ -136,7 +283,11 @@ img{max-width:100%;display:block}
 .job ul{margin:10px 0 0;padding-left:1.1em;color:#c7d1e2}
 .job li{margin:4px 0}
 </style>
-<section class="sec alt" id="experience"><div class="wrap">
+<section class="phs" data-pg="experience"><div class="wrap">
+<div class="ph"><div class="phi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1"/><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 12h18"/></svg></div><div class="pht"><h1>Experience</h1><p>Joseph Edwin Agbo • IT Administrator, Doha</p></div><div class="phr"><a class="pill" href="#cv">View CV</a></div></div>
+<div class="kp"><a class="k a1" href="#jobs"><span>Current role</span><b>1</b><small>IT Admin for 3 companies</small><i class="ka">→</i></a><a class="k a2" href="#jobs"><span>Companies supported</span><b>5</b><small>Across Doha, Qatar</small><i class="ka">→</i></a><a class="k a3" href="#cv"><span>In IT since</span><b>2018</b><small>Admin, support, development</small><i class="ka">→</i></a><a class="k a4" href="#jobs"><span>Positions held</span><b>7</b><small>See timeline below</small><i class="ka">→</i></a></div>
+</div></section>
+<section class="sec alt" id="experience" data-pg="experience"><div class="wrap">
 <div class="kick">Career</div><h2>Work experience</h2>
 <div class="tl" id="jobs"></div>
 </div></section>
@@ -148,25 +299,29 @@ img{max-width:100%;display:block}
 .ok{background:rgba(34,197,94,.14);color:#4ade80}.go{background:rgba(245,158,11,.14);color:#fbbf24}.bl{background:rgba(59,130,246,.16);color:var(--blue2)}
 .pj .chips{margin-top:auto;padding-top:16px}
 </style>
-<section class="sec" id="projects"><div class="wrap">
+<section class="phs" data-pg="projects"><div class="wrap">
+<div class="ph"><div class="phi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 13 9 5 9-5"/></svg></div><div class="pht"><h1>Projects</h1><p>Systems, websites and software I have built</p></div><div class="phr"><a class="pill" href="#case-files">Cloud System</a> <a class="pill" href="#case-pixel">Meta Pixel</a></div></div>
+<div class="kp"><a class="k a1" href="#plist"><span>Projects</span><b>9</b><small>Built and delivered</small><i class="ka">→</i></a><a class="k a2" href="#case-files"><span>Case studies</span><b>2</b><small>Cloud System · Meta Pixel</small><i class="ka">→</i></a><a class="k a3" href="#case-files"><span>Budget</span><b>QAR 0</b><small>In-house build</small><i class="ka">→</i></a><a class="k a4" href="#case-files"><span>Automated checks</span><b>99</b><small>All passing</small><i class="ka">→</i></a></div>
+</div></section>
+<section class="sec" id="projects" data-pg="projects"><div class="wrap">
 <div class="kick">Portfolio</div><h2>Projects I have built</h2>
 <div class="c3" id="plist"></div>
 <div class="cs card" id="case-files">
- <span class="badge go">Case study · In progress (design stage)</span>
- <h3 style="font-size:22px">Noble Services Files – secure cloud shared-folder system</h3>
+ <span class="badge ok">Case study · Live since 9 Dec 2026</span>
+ <h3 style="font-size:22px">Noble Services Cloud System – Main Hub, Admin website and IT Tracker</h3>
  <p class="lead">A secure, cloud-based shared-folder system for a Qatar services company, designed and built in-house by the IT team on hosting the company already paid for, with a budget of QAR 0. My role: IT Admin and project owner. I planned the project, wrote the charter, designed the system with the IT Support colleague, built and tested the prototype and the working system, and run the project in the company’s own project tracker.</p>
  <div class="facts">
   <div><b>QAR 0</b><small>Budget – existing cPanel hosting</small></div>
   <div><b>QAR 9,000</b><small>Static IP cost avoided</small></div>
   <div><b>99</b><small>Automated end-to-end checks passing</small></div>
-  <div><b>4 Feb 2027</b><small>Planned go-live</small></div>
+  <div><b>Live</b><small>Installed 8–9 Dec 2026</small></div>
  </div>
  <div class="g2">
   <div>
    <h4>The problem</h4>
    <ul><li>Company files were passed around by email, WhatsApp and USB sticks.</li><li>Nobody knew which copy was the latest, who had opened sensitive files such as salary sheets, or what a leaver still had.</li><li>There was no budget for a paid file-sharing product.</li></ul>
    <h4 style="margin-top:18px">Goals</h4>
-   <ul><li>One private, secure place for every department’s files.</li><li>Password plus a 6-digit phone code (two-factor) for every sign-in.</li><li>No access from outside the office unless the IT administrator approves working from home.</li><li>Only the person who uploaded a file can delete it.</li><li>Every action recorded in an activity log.</li></ul>
+   <ul><li>One private, secure place for every department’s files.</li><li>Password plus a one-time email code for every sign-in from outside the office.</li><li>No access from outside the office unless the IT administrator approves working from home.</li><li>Only the person who uploaded a file can delete it.</li><li>Every action recorded in an activity log.</li></ul>
   </div>
   <div>
    <h4>The solution</h4>
@@ -174,23 +329,103 @@ img{max-width:100%;display:block}
   </div>
  </div>
  <h4 style="margin-top:20px">Security</h4>
- <div class="chips" style="margin-top:10px"><span>2FA (authenticator app)</span><span>AES-256-GCM secrets</span><span>CSRF protection</span><span>Lockout after 5 failures</span><span>Address blocking</span><span>30-min idle sign-out</span><span>Script files blocked</span><span>100 MB limit</span><span>30-day recycle bin</span><span>Daily + weekly off-site backups</span></div>
+ <div class="chips" style="margin-top:10px"><span>Email sign-in codes</span><span>Home PIN for remote admin</span><span>AES-256-GCM secrets</span><span>CSRF protection</span><span>Lockout after 5 failures</span><span>Address blocking</span><span>30-min idle sign-out</span><span>Script files blocked</span><span>100 MB limit</span><span>30-day recycle bin</span><span>Daily + weekly off-site backups</span></div>
  <h4 style="margin-top:20px">Technology</h4>
- <div class="chips" style="margin-top:10px"><span>PHP 8</span><span>MySQL</span><span>cPanel (AutoSSL, backups)</span><span>Google / Microsoft Authenticator</span><span>HTML/CSS/JavaScript prototype</span><span>Python end-to-end tests</span></div>
+ <div class="chips" style="margin-top:10px"><span>PHP 8</span><span>MySQL</span><span>cPanel (AutoSSL, backups)</span><span>Resend (system email)</span><span>GoDaddy DNS &amp; SSL</span><span>HTML/CSS/JavaScript prototype</span><span>Python end-to-end tests</span></div>
  <h4 style="margin-top:20px">How the project is run</h4>
- <p style="color:#c7d1e2;margin:8px 0 0">A full project charter (objective, scope, 6 stages, 32 tasks, roles, success measures, risk register, communication plan, change control), tracked in the company’s own project tracker with stage and task alarms, reminder emails and an automatically drawn life cycle. Sponsor: the Operations Manager.</p>
- <div class="steps"><span>Start · 6 Dec 2026</span><span>1 Design</span><span class="m">Sponsor sign-off · 17 Dec</span><span>2 Set up</span><span>3 Build and install</span><span>4 Testing and security</span><span class="m">Go-live decision · 28 Jan</span><span>5 Training and go-live · 4 Feb 2027</span><span>6 Support and close · 18 Feb 2027</span></div>
- <p style="color:var(--soft);margin:14px 0 0"><b style="color:#fff">Status (Dec 2026):</b> Stage 1 (Design) in progress. Charter complete, office network checked with Ooredoo, prototype ready, kick-off with the sponsor booked. Working system built and tested; installation planned for January 2027.</p>
- <h4 style="margin-top:22px">Screens and diagrams</h4>
+ <p style="color:#c7d1e2;margin:8px 0 0">A full project charter (objective, scope, 6 stages, 32 tasks, roles, success measures, risk register, communication plan, change control), tracked in the IT Tracker with stage and task alarms and reminder emails. Sponsor: the Operations Manager.</p>
+ <div class="steps"><span>Planned · Nov 2026</span><span>Prototype and security design</span><span class="m">Installed · 8–9 Dec 2026</span><span class="m">Live · 9 Dec 2026</span><span>Staff self sign-up · 10 Dec</span><span>Remote admin, “My work”, guide · 13 Dec</span><span>Ongoing support</span></div>
+ <p style="color:var(--soft);margin:14px 0 0"><b style="color:#fff">Status:</b> Live on the company’s own domain since 9 December 2026, with three parts: the <b style="color:#fff">Main Hub</b> (department folders, file sharing and “My work”), a separate <b style="color:#fff">Admin website</b> (staff accounts, access, security and logs) and the <b style="color:#fff">IT Tracker</b> (projects, tasks, renewals, inventory and work evidence that feeds the HR portal’s experience letters). I set the requirements, ran the hosting (GoDaddy cPanel, MySQL, DNS, SSL), deployed and tested every release, and manage accounts and security. The code was written with an AI coding assistant under my direction.</p>
+ <h4 style="margin-top:22px">What I delivered</h4>
+ <div class="tw"><table class="dl"><thead><tr><th>Date</th><th>Work</th><th>Result</th></tr></thead><tbody>
+ <tr><td>14 Dec 2026</td><td>Fixed the office Canon imageRUNNER ADVANCE printer</td><td>Printing restored, colour test page passed, logged with 3 photos</td></tr>
+ <tr><td>13 Dec 2026</td><td>Fixed sign-in codes not reaching Gmail</td><td>Corrected the SPF record and moved system email to Resend; codes now arrive in about a minute</td></tr>
+ <tr><td>13 Dec 2026</td><td>“My work” on the Main Hub for every staff member</td><td>Staff start a job, get a reminder, add 3 photos, and it goes into their experience letter</td></tr>
+ <tr><td>13 Dec 2026</td><td>“Add work” tab in the IT Tracker</td><td>Any job, alone or with others, recorded under each person’s HR number</td></tr>
+ <tr><td>13 Dec 2026</td><td>Admin website from home, with a 3-digit home PIN</td><td>Admin works remotely with password + email code + PIN</td></tr>
+ <tr><td>13 Dec 2026</td><td>Admin and user guide, plus printable PDF</td><td>10-page step-by-step guide for running the system</td></tr>
+ <tr><td>10 Dec 2026</td><td>Self sign-up for staff</td><td>Staff with a company email create their own account; the admin confirms the department</td></tr>
+ <tr><td>9 Dec 2026</td><td>Easier, safer sign-in</td><td>No code on the office network, trusted computers remembered for 30 days, code always asked from outside</td></tr>
+ <tr><td>9 Dec 2026</td><td>Tracker staff list and work evidence</td><td>HR numbers for all staff, evidence uploads, a feed for the HR portal’s experience letters</td></tr>
+ <tr><td>8–9 Dec 2026</td><td>Installed the system on the company hosting</td><td>Database, websites, DNS records and SSL certificates set up; first admin account created</td></tr>
+ <tr><td>Nov 2026</td><td>Planned and built the system</td><td>Kick-off pack, requirements, security design, working prototype</td></tr>
+ </tbody></table></div>
+ <div class="g2" style="margin-top:22px">
+  <div class="card ts"><span class="badge bl">Troubleshooting · 13 Dec 2026</span><h3>Sign-in codes not reaching Gmail</h3>
+   <ol><li>Checked Inbox, Spam and Promotions: no email at all.</li><li>Checked the system’s activity log: 4 codes logged as sent, so the website worked and delivery failed.</li><li>Checked the domain’s SPF record: it allowed only the server’s own IP and Microsoft 365.</li><li>Found that GoDaddy cPanel relays mail through its own servers, so Gmail treated it as unauthenticated.</li><li>Added GoDaddy’s relay to the SPF record; Gmail still held the mail.</li><li>Set up a sending-only Resend key for the domain and switched system email to Resend.</li></ol>
+   <p><b>Result:</b> the next code arrived within a minute. All system email now goes through Resend, with the server’s own mail kept as a backup.</p></div>
+  <div class="card ts"><span class="badge bl">Hardware support · 13–14 Dec 2026</span><h3>Canon imageRUNNER ADVANCE printer</h3>
+   <ol><li>Opened the front cover: the waste toner box was full, with magenta toner spilled inside.</li><li>Removed the waste toner box and disposed of the toner safely.</li><li>Replaced the toner cartridge.</li><li>Cleaned the spilled toner inside the front cover.</li><li>Printed a colour test page I made for the job: solid blocks, 10–100% steps, streak bars and small text.</li></ol>
+   <p><b>Result:</b> all four colours print solid and even, with no streaks and sharp text down to 6 pt. Logged in the IT Tracker with 3 photos as evidence.</p></div>
+ </div>
+ <h4 style="margin-top:22px">Admin console – I run it</h4>
+ <p style="color:var(--soft);margin:6px 0 0;max-width:860px">As the system administrator I manage every staff account from the Admin website: adding and deactivating users, setting departments and roles (Admin, Head), approving work from home for 1, 7, 30 or 90 days, handling folder requests, and watching locked accounts, refused sign-in attempts, storage and the activity log. The IT Tracker sits beside it for projects, tasks, assets and renewals. Staff names, emails, HR numbers and the company name are blurred.</p>
+ <div class="facts" style="margin-top:14px">
+  <div><b>Admin</b><small>Full control of the system</small></div>
+  <div><b>All staff</b><small>Accounts, roles and departments</small></div>
+  <div><b>1–90 days</b><small>Work-from-home approvals</small></div>
+  <div><b>24 h</b><small>Refused sign-ins monitored</small></div>
+ </div>
+ <div class="gal" id="nsadmin"></div>
+ <h4 style="margin-top:22px">Evidence from the live system</h4>
+ <p style="color:var(--soft);margin:6px 0 0">Taken while doing the work, 13–14 December 2026. Server addresses and keys are blurred. Tap to enlarge.</p>
+ <div class="gal" id="nslive"></div>
+ <h4 style="margin-top:22px">Design screens and diagrams</h4>
  <p style="color:var(--soft);margin:6px 0 0">All screenshots use demo data (made-up names and example addresses). Tap to enlarge.</p>
  <div class="gal" id="nsf"></div>
+</div>
+<div class="cs card" id="case-pixel" style="margin-top:26px">
+ <span class="badge ok">Case study · Dec 2026</span>
+ <h3 style="font-size:22px">Meta Pixel setup for the Active8 Shopify store</h3>
+ <p class="lead">Installed and verified Meta tracking on shopactive8.com, an online womenswear store, so the marketing team could start advertising on Facebook and Instagram. Role: developer and IT administrator.</p>
+ <div class="facts">
+  <div><b>Active</b><small>Pixel detected on the live store</small></div>
+  <div><b>4 events</b><small>Verified firing</small></div>
+  <div><b>Purchase</b><small>Set up, fires on the first order</small></div>
+  <div><b>Phase 2</b><small>Handed to marketing</small></div>
+ </div>
+ <div class="g2">
+  <div>
+   <h4>The problem</h4>
+   <ul><li>The marketing team could not start paid ads until the store reported visitor activity to Meta.</li><li>The store had no Meta Pixel, so Meta could not see who viewed products, added to cart or bought.</li></ul>
+  </div>
+  <div>
+   <h4>What I did</h4>
+   <ul><li>Added the pixel as a Shopify <b>custom pixel</b> instead of editing theme code, so checkout and purchase are tracked too.</li><li>Adapted the code to Shopify's format with page view, product view, add to cart, checkout started and purchase events.</li><li>Checked no second Meta pixel was installed, to avoid double counting.</li><li>Tested on the live store with Meta Pixel Helper and reported back to marketing.</li></ul>
+  </div>
+ </div>
+ <div class="chips" style="margin-top:14px"><span>Shopify</span><span>Custom pixels</span><span>JavaScript</span><span>Meta Pixel</span><span>Event tracking</span><span>Meta Pixel Helper</span><span>Testing and QA</span></div>
+ <div class="gal" id="pixel" style="margin-top:18px"></div>
 </div>
 <h3 style="font-size:20px;margin-top:34px">Work evidence</h3>
 <p style="color:var(--soft);margin:6px 0 0">Screenshots from live systems I built. Sensitive details are hidden. Tap to enlarge.</p>
 <div class="gal" id="work"></div>
+<h3 style="font-size:20px;margin-top:34px">HR Portal – design</h3>
+<p style="color:var(--soft);margin:6px 0 0;max-width:820px">The HR Portal I built for Noble Services and Q360: an access-code sign-in per company and role, a dashboard with a joined-by-month filter and department totals, contract-expiry alerts with one-click actions, staff status cards and the staff database. Its clean dark dashboard style is also the design idea behind this portfolio. Staff names, IDs, dates and salaries are blurred.</p>
+<div class="gal" id="hrd"></div>
 </div></section>
 
-<section class="sec alt" id="research"><div class="wrap">
+<section class="phs" data-pg="websites"><div class="wrap">
+<div class="ph"><div class="phi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><circle cx="6.5" cy="6.5" r=".6"/><circle cx="9" cy="6.5" r=".6"/><path d="M8 14l-2 2 2 2M16 14l2 2-2 2M13 13l-2 6"/></svg></div><div class="pht"><h1>Websites designed by Joseph</h1><p>Live websites and web apps I designed, built and manage</p></div><div class="phr"><a class="pill" href="https://shopactive8.com" target="_blank" rel="noopener">Visit a site ↗</a></div></div>
+<div class="kp"><a class="k a1" href="#sites"><span>Live websites</span><b>6</b><small>Online now</small><i class="ka">→</i></a><a class="k a2" href="#sites"><span>E-commerce</span><b>Shopify</b><small>Active8 online store</small><i class="ka">→</i></a><a class="k a3" href="#sites"><span>Languages</span><b>EN · AR</b><small>English and Arabic sites</small><i class="ka">→</i></a><a class="k a4" href="#projects"><span>More builds</span><b>Projects</b><small>Systems and web apps</small><i class="ka">→</i></a></div>
+</div></section>
+<section class="sec" id="sites" data-pg="websites"><div class="wrap">
+<div class="kick">Portfolio</div><h2>Live websites</h2>
+<p style="color:var(--soft);margin:6px 0 0">Click a site to visit it.</p>
+<div class="sites">
+ <a class="site" href="https://shopactive8.com" target="_blank" rel="noopener"><img src="site-active8.jpg" alt="Active8 online store home page"><div><span class="badge ok">Live · Shopify</span><h3>Active8 online store</h3><p>E-commerce store for a Qatar fashion brand: Shopify theme design, product catalogue, payments and ongoing management.</p><b>shopactive8.com ↗</b></div></a>
+ <a class="site" href="https://nobleservicesqatar.com" target="_blank" rel="noopener"><img src="site-noble.jpg" alt="Noble Services Qatar home page"><div><span class="badge ok">Live · Company website</span><h3>Noble Services Qatar</h3><p>Bilingual company website for a hotel cleaning, manpower and valet services company, with WhatsApp and social links.</p><b>nobleservicesqatar.com ↗</b></div></a>
+ <a class="site" href="https://nobleservicesqatar.com/oncall" target="_blank" rel="noopener"><img src="site-oncall.jpg" alt="Noble Services on-call booking page"><div><span class="badge ok">Live · Web app</span><h3>On-call services booking</h3><p>English and Arabic booking flow: customers choose a service, see fixed prices for cleaning and valet, and request quotations on WhatsApp.</p><b>nobleservicesqatar.com/oncall ↗</b></div></a>
+ <a class="site" href="https://q360solution.com" target="_blank" rel="noopener"><img src="site-q360.jpg" alt="Q360 Solution home page"><div><span class="badge ok">Live · Company website</span><h3>Q360 Solution</h3><p>Bilingual website for a Doha training, development and conference company: services, clients and accreditations, built and continuously fine-tuned.</p><b>q360solution.com ↗</b></div></a>
+ <a class="site" href="https://aldehreeez.com" target="_blank" rel="noopener"><img src="site-aldehreez.jpg" alt="Aldehreez Manpower home page"><div><span class="badge ok">Live · Company website</span><h3>Aldehreez Manpower</h3><p>English and Arabic website for a Doha household-staff agency: services, packages, candidates, reviews, a staff portal and WhatsApp and call buttons.</p><b>aldehreeez.com ↗</b></div></a>
+ <a class="site" href="https://da3ssa.com" target="_blank" rel="noopener"><img src="site-dassa.jpg" alt="DASSA Perfumes home page"><div><span class="badge ok">Live · Online store</span><h3>DASSA Perfumes</h3><p>Arabic and English online perfume store for a Qatar fragrance brand: collection, brand story, FAQ, cart and pay on delivery across Qatar.</p><b>da3ssa.com ↗</b></div></a>
+</div>
+</div></section>
+<section class="phs" data-pg="research"><div class="wrap">
+<div class="ph"><div class="phi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></svg></div><div class="pht"><h1>Research</h1><p>Cybersecurity research and peer review</p></div><div class="phr"><a class="pill" href="https://doi.org/10.5281/zenodo.20032508">Read paper</a></div></div>
+<div class="kp"><a class="k a1" href="https://doi.org/10.5281/zenodo.20032508" target="_blank" rel="noopener"><span>Published</span><b>1</b><small>VAPT study, Zenodo</small><i class="ka">→</i></a><a class="k a2" href="#research"><span>In progress</span><b>1</b><small>Journal submission</small><i class="ka">→</i></a><a class="k a3" href="#review"><span>Peer reviews</span><b>2</b><small>JCERP · 2 completed</small><i class="ka">→</i></a><a class="k a4" href="#research"><span>Focus</span><b>Web</b><small>Application security</small><i class="ka">→</i></a></div>
+</div></section>
+<section class="sec alt" id="research" data-pg="research"><div class="wrap">
 <div class="kick">Research</div><h2>Research and publications</h2>
 <div class="g2">
  <div class="card">
@@ -205,9 +440,9 @@ img{max-width:100%;display:block}
   <p>Preparing the VAPT study for submission to the Journal of Cybersecurity Education, Research and Practice (JCERP).</p>
  </div>
  <div class="card">
-  <span class="badge ok">Completed · Nov 2026</span>
+  <span class="badge ok">2 reviews completed</span>
   <h3>Peer Reviewer – JCERP</h3>
-  <p>Invited by the editor to review a manuscript for the Journal of Cybersecurity Education, Research and Practice (Kennesaw State University, Elsevier Digital Commons). Submitted a full review report with a recommendation.</p>
+  <p>Invited by the editor to review a manuscript for the Journal of Cybersecurity Education, Research and Practice (Kennesaw State University, Elsevier Digital Commons). Submitted a full review report with a recommendation. Invited back for a second review (MS #1394) in December 2026 and submitted it on 19 December 2026, two weeks before the January 2027 deadline, recommending major revisions.</p>
  </div>
 </div>
 <div class="gal" id="review" style="margin-top:22px"></div>
@@ -239,7 +474,11 @@ img{max-width:100%;display:block}
 .series{margin:10px 0 0;color:var(--soft)}
 @media(max-width:760px){.bk{grid-template-columns:minmax(0,1fr)}.cov{max-width:240px}}
 </style>
-<section class="sec" id="books"><div class="wrap">
+<section class="phs" data-pg="writing"><div class="wrap">
+<div class="ph"><div class="phi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h10a4 4 0 0 1 4 4v12H8a4 4 0 0 1-4-4V4Z"/><path d="M18 20V8"/><path d="M8 8h6M8 12h6"/></svg></div><div class="pht"><h1>Writing &amp; Brand</h1><p>Author of The Symbol of Money • Founder of Take A Rest</p></div><div class="phr"><a class="pill" href="#brand">The brand</a></div></div>
+<div class="kp"><a class="k a1" href="#books"><span>Novels</span><b>3</b><small>Linked trilogy</small><i class="ka">→</i></a><a class="k a2" href="#books"><span>Published</span><b>1</b><small>Amazon KDP</small><i class="ka">→</i></a><a class="k a3" href="#tar"><span>Brand designs</span><b>10</b><small>Take A Rest collection</small><i class="ka">→</i></a><a class="k a4" href="#books"><span>Status</span><b>Book 2</b><small>Writing now</small><i class="ka">→</i></a></div>
+</div></section>
+<section class="sec" id="books" data-pg="writing"><div class="wrap">
 <div class="kick">Writing</div><h2>Books</h2>
 <p class="series">A linked trilogy about a generation caught in the chase for money, status and the "soft life" in contemporary Nigeria, and what that chase costs.</p>
 <div class="bk">
@@ -250,12 +489,13 @@ img{max-width:100%;display:block}
   <p class="logl">"What is a man worth, if he has no money?"</p>
   <p>In the Nigeria of right now, a university student watches the people he loves vanish one by one into the chase for money, until the day the chase takes the one person he never saw coming.</p>
   <p>Dube arrives at a private university and shares Room 214 with six others, including the calm, gentle Kena. Over several years he watches his generation chase money through fraud, ritual and the "soft life". When Kena dies quietly during his service year, Dube is forced to reckon with what they were all chasing, and learns to see life "with different eyes."</p>
-  <div class="facts"><span>Literary novel</span><span>10 chapters + Author's Note</span><span>Self-published on Amazon KDP</span><span>eBook and paperback</span><span>ISBN 9798140328542</span></div>
+  <div class="facts"><span>Literary novel</span><span>10 chapters + Author's Note</span><span>Published on Amazon · Nov 2026</span><span>Kindle Unlimited</span></div>
+  <div class="buy"><a class="bb" href="https://www.amazon.com/dp/B0HRF6PW4P" target="_blank" rel="noopener"><b>Paperback</b><span>$9.99 on Amazon</span></a><a class="bb k" href="https://www.amazon.com/dp/B0HR9NC726" target="_blank" rel="noopener"><b>Kindle eBook</b><span>$4.99 · free on Kindle Unlimited</span></a></div>
  </div>
 </div>
 <div class="next">
  <div class="card mini"><div class="pair"><button class="th cv2" data-src="book-void-front.jpg" data-t="The Void – front cover"><img src="book-void-front.jpg" alt="The Void – front cover"><span>Front</span></button><button class="th cv2" data-src="book-void-back.jpg" data-t="The Void – back cover"><img src="book-void-back.jpg" alt="The Void – back cover"><span>Back</span></button></div><div><span class="badge go">Book 2 · Writing now</span><h3>The Void</h3><p class="logl" style="font-size:16px">"You can have it all, and still have nothing."</p><p>He built the house they told him to build. There was no one in it. The money came, the name came, the big house in the village came, and still, in the silence, there was a hole nothing could fill: the emptiness the symbol was always hiding.</p></div></div>
- <div class="card mini"><div class="pair"><button class="th cv2" data-src="book-rest-front.jpg" data-t="Take A Rest – front cover"><img src="book-rest-front.jpg" alt="Take A Rest – front cover"><span>Front</span></button><button class="th cv2" data-src="book-rest-back.jpg" data-t="Take A Rest – back cover"><img src="book-rest-back.jpg" alt="Take A Rest – back cover"><span>Back</span></button></div><div><span class="badge bl">Book 3 · Planned</span><h3>Take A Rest</h3><p class="logl" style="font-size:16px">"Everybody is running. Nobody knows where to."</p><p>In a city that never stops, one young man sits down in the middle of the noise and does the unthinkable: nothing. A quiet rebellion against a generation that mistook motion for meaning. Also the name of the author's clothing brand.</p></div></div>
+ <div class="card mini"><div class="pair"><button class="th cv2" data-src="book-rest-front.jpg" data-t="Take A Rest – front cover"><img src="book-rest-front.jpg" alt="Take A Rest – front cover"><span>Front</span></button><button class="th cv2" data-src="book-rest-back.jpg" data-t="Take A Rest – back cover"><img src="book-rest-back.jpg" alt="Take A Rest – back cover"><span>Back</span></button></div><div><span class="badge bl">Book 3 · Planned</span><h3>Take A Rest</h3><p class="logl" style="font-size:16px">"Everybody is running. Nobody knows where to."</p><p>In a city that never stops, one young man sits down in the middle of the noise and does the unthinkable: nothing. A quiet rebellion against a generation that mistook motion for meaning. The novel was inspired by my clothing brand, Take A Rest. The two are separate works: the brand came first, and the novel goes deeper into what the brand stands for.</p></div></div>
 </div>
 </div></section>
 
@@ -266,10 +506,26 @@ img{max-width:100%;display:block}
 .tbl tr:last-child td{border-bottom:0}
 @media(max-width:640px){.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0;display:flex;justify-content:space-between;gap:12px}.stack td::before{content:attr(data-l);color:var(--soft);font-size:13px;flex:none}}
 </style>
-<section class="sec" id="scholarships"><div class="wrap">
-<div class="kick">Education goals</div><h2>Scholarships</h2>
-<div class="card" style="margin-top:22px"><table class="tbl stack"><thead><tr><th>Programme</th><th>Field</th><th>Status</th></tr></thead><tbody id="sch"></tbody></table></div>
+<section class="sec br" id="brand" data-pg="writing"><div class="wrap">
+<div class="kick">Founder · Fashion brand</div><h2>Take A Rest<span style="color:#c9a66b">™</span> <span class="it" style="font-weight:500;color:#b8afa2">by Ae.jr</span></h2>
+<div class="bhero">
+ <img src="tar-logo.png" alt="Take A Rest badge logo: a boy at sunset releasing a dove">
+ <div>
+  <p class="q">“Beyond money, what will satisfy you completely?”</p>
+  <p class="short">Made for the pause.</p>
+  <p class="story">Take A Rest was born from a simple thought: we work tirelessly and give everything we have, for things we will all leave behind one day. The badge says it without words: a boy at sunset, opening his hand to let a dove fly free, because resting is letting go of the weight you carry. Every piece carries that badge, so the reminder to slow down and ask what really matters goes wherever you go. Each piece is signed Ae.jr, the name of founder Agbo Edwin Joseph Junior.</p>
+  <p class="story">The brand also inspired my third novel, <em>Take A Rest</em>. The brand and the novel are separate works; the novel takes the brand’s idea further and explores in story what it stands for.</p>
+  <div class="sw"><span><i style="background:#0b0a09"></i>Ink</span><span><i style="background:#efe8dc"></i>Bone</span><span><i style="background:#c9a66b"></i>Gold</span><span><i style="background:#e0782f"></i>Sunset</span><span><i style="background:#b23a1e"></i>Deep Sunset</span></div>
+ </div>
+</div>
+<h3 style="font-size:20px;margin-top:36px">The collection</h3>
+<p style="color:#b8afa2;margin:6px 0 0">Tees, tanks, polos, shorts, caps and tailoring, each carrying the badge. Tap to enlarge.</p>
+<div class="gal" id="tar"></div>
+
 </div></section>
+
+
+
 
 <style>
 .e2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:22px}
@@ -289,17 +545,33 @@ img{max-width:100%;display:block}
 .th small{color:var(--soft);font-size:13px}
 @media(max-width:860px){.e2{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="sec alt" id="certificates"><div class="wrap">
+<section class="phs" data-pg="education"><div class="wrap">
+<div class="ph"><div class="phi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></div><div class="pht"><h1>Education &amp; Certificates</h1><p>Degrees, certifications and scholarship applications</p></div><div class="phr"><a class="pill" href="#scholarships">Scholarships</a></div></div>
+<div class="kp"><a class="k a1" href="#gal"><span>CGPA</span><b>3.63</b><small>BSc IT, Second Class Upper</small><i class="ka">→</i></a><a class="k a2" href="#certs"><span>Certifications</span><b>CEH v12</b><small>Aptech &amp; EC-Council</small><i class="ka">→</i></a><a class="k a3" href="#certs"><span>Alison courses</span><b>5</b><small>3 diplomas + 2 certificates</small><i class="ka">→</i></a><a class="k a4" href="#scholarships"><span>Scholarships</span><b>2</b><small>Erasmus Mundus</small><i class="ka">→</i></a></div>
+</div></section>
+<section class="sec alt" id="certificates" data-pg="education"><div class="wrap">
 <div class="kick">Credentials</div><h2>Education and certificates</h2>
 <div class="e2">
  <div class="card"><h3>Education</h3>
   <div class="ed"><b>BSc Information Technology</b><span>Bingham University, Karu, Nigeria · Second Class Upper, CGPA 3.63 / 4.00</span></div>
-  <div class="ed"><b>Diploma in Information Technology Management</b><span>Alison (online) · completed with 85%</span></div>
-  <div class="ed"><b>Diploma in C# Programming</b><span>Alison (online)</span></div>
+  <div class="ed"><b>Diploma in Information Technology Management</b><span>Alison (online) · completed Oct 2022 with 85%</span></div>
+  <div class="ed"><b>Diploma in C# Programming</b><span>Alison (online) · completed Oct 2022</span></div>
  </div>
  <div class="card"><h3>Certifications and training</h3><ul class="cl" id="certs"></ul></div>
 </div>
 <div class="gal" id="gal"></div>
+</div></section>
+<section class="sec" id="memberships" data-pg="education"><div class="wrap">
+<div class="kick">Professional bodies</div><h2>Professional memberships</h2>
+<div class="mems">
+ <div class="mem"><b>NCS</b><div><h3>Nigeria Computer Society</h3><p>Member</p></div></div>
+ <div class="mem"><b>ISACA</b><div><h3>Information Systems Audit and Control Association</h3><p>Member</p></div></div>
+ <div class="mem"><b>NACOS</b><div><h3>National Association of Computing Students</h3><p>Member during my BSc studies</p></div></div>
+</div>
+</div></section>
+<section class="sec" id="scholarships" data-pg="education"><div class="wrap">
+<div class="kick">Education goals</div><h2>Scholarships</h2>
+<div class="card" style="margin-top:22px"><table class="tbl stack"><thead><tr><th>Programme</th><th>Field</th><th>Status</th></tr></thead><tbody id="sch"></tbody></table></div>
 </div></section>
 
 <style>
@@ -307,7 +579,7 @@ img{max-width:100%;display:block}
 .cvw .th img{height:auto;aspect-ratio:210/297;object-fit:contain}
 @media(max-width:640px){.cvw{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="sec" id="cv"><div class="wrap">
+<section class="sec" id="cv" data-pg="experience"><div class="wrap">
 <div class="kick">Résumé</div><h2>My CV</h2>
 <p style="color:var(--soft);margin:8px 0 0">Tap a page to view it full size. For a PDF copy, contact me and I will send it right away.</p>
 <div class="cvw" id="cvw"></div>
@@ -327,7 +599,61 @@ img{max-width:100%;display:block}
 .foot{text-align:center;color:var(--soft);font-size:14px;padding:30px 0 40px;border-top:1px solid var(--line);margin-top:20px}
 @media(max-width:860px){.ct{grid-template-columns:minmax(0,1fr);padding:24px}}
 </style>
-<section class="sec" id="contact"><div class="wrap">
+<section class="phs" data-pg="artists"><div class="wrap">
+<div class="ph"><div class="phi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></div><div class="pht"><h1>Artist Management</h1><p>Artist manager • Catalogue, image and contracts</p></div><div class="phr"><a class="pill" href="#catalogue">Catalogue</a></div></div>
+<div class="kp"><a class="k a1" href="#roster"><span>Artist managed</span><b>Kavah</b><small>Nigerian artist</small><i class="ka">→</i></a><a class="k a2" href="#catalogue"><span>Releases</span><b>7</b><small>Singles in the catalogue</small><i class="ka">→</i></a><a class="k a3" href="#contract"><span>Managing since</span><b>Aug 2025</b><small>First management contract</small><i class="ka">→</i></a><a class="k a4" href="#contract"><span>Contract</span><b>Renewal</b><small>Awaiting artist’s signature</small><i class="ka">→</i></a></div>
+</div></section>
+<section class="sec" id="roster" data-pg="artists"><div class="wrap">
+<div class="kick">Roster</div><h2>Kavah</h2>
+<p style="color:#c7d1e2;max-width:820px;margin:10px 0 0">I am the manager of Kavah, an independent recording artist from Abuja, Nigeria, on the label Kavah Republic. I handle his releases and promotion, his image and styling for shows and shoots, and his management contract.</p>
+</div></section>
+<section class="sec" id="catalogue" data-pg="artists"><div class="wrap">
+<div class="kick">Catalogue</div><h2>Uploaded music</h2>
+<p style="color:#c7d1e2;max-width:820px;margin:10px 0 0">Seven releases under the label <b>Kavah Republic</b>, available on Spotify, Audiomack, Gaana and other streaming platforms.</p>
+<div class="songs"><div class="song"><img src="kv-04.jpg" alt="Would You cover"><b>Would You</b><span>feat. Risky Intl · Nov 2025</span></div><div class="song"><img src="kv-million.jpg" alt="Million Love cover"><b>Million Love</b><span>feat. Pula · 2026 · latest release</span></div><div class="song"><img src="kv-c-sms.jpg" alt="Save My Soul (SMS) cover"><b>Save My Soul (SMS)</b><span>2026</span></div><div class="song"><img src="kv-c-khalas.jpg" alt="Khalas cover"><b>Khalas</b><span>feat. Cosmos · Mar 2026</span></div><div class="song"><img src="kv-c-showlove.jpg" alt="Show Love cover"><b>Show Love</b><span>Jan 2026</span></div><div class="song"><img src="kv-c-skyfall.jpg" alt="Sky Fall cover"><b>Sky Fall</b><span>2025</span></div><div class="song"><img src="kv-c-best.jpg" alt="The Best cover"><b>The Best</b><span>Oct 2025</span></div></div>
+<div class="plats">
+ <div><b>Audiomack</b><span>Verified artist</span><em>6,093 total plays · 117 followers</em></div>
+ <div><b>Spotify</b><span>Artist profile</span><em>34 monthly listeners</em></div>
+ <div><b>Gaana</b><span>Listed</span><em>“Khalas” (2026)</em></div>
+</div>
+<h3 style="font-size:18px;margin-top:28px">Listening</h3>
+<p style="color:var(--soft);margin:6px 0 0">Screenshots from his Audiomack and Spotify profiles and streaming dashboards: total plays, monthly listeners, time streamed and top listening countries (Nigeria, United States, United Kingdom, Qatar, Australia).</p>
+<div class="gal" id="kvs" style="margin-top:16px"></div>
+</div></section>
+<section class="sec" id="styling" data-pg="artists"><div class="wrap">
+<div class="kick">Image &amp; styling</div><h2>Artist styling</h2>
+<p style="color:#c7d1e2;max-width:820px;margin:10px 0 0">I look after Kavah’s image: I give him clothing ideas and put together his outfits for shows, shoots and releases. Together we built his signature look: the cap, always on stage, with relaxed streetwear such as oversized tees, camo and denim shorts and white crew socks.</p>
+<div class="chips" style="margin-top:14px"><span>Stage outfits</span><span>Signature cap look</span><span>Photo-shoot styling</span><span>Single-cover looks</span><span>Streetwear</span></div>
+<div class="gal" id="kv" style="margin-top:20px"></div>
+</div></section>
+<section class="sec" id="contract" data-pg="artists"><div class="wrap">
+<div class="kick">Agreements</div><h2>Management contract</h2>
+<div class="tl2">
+ <div class="ti done"><b>Aug 2025</b><span>First artist management contract signed with Kavah</span></div>
+ <div class="ti"><b>Dec 2026</b><span>Contract renewal prepared and sent, awaiting the artist’s signature</span></div>
+</div>
+<p style="color:var(--soft);margin:14px 0 0">Contract documents are private and are not shown here.</p>
+</div></section>
+<section class="phs" data-pg="vault"><div class="wrap">
+<div class="ph"><div class="phi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="12" cy="12" r="3.5"/><path d="M12 8.5V7M12 17v-1.5M15.5 12H17M7 12h1.5"/><path d="M5 20v1M19 20v1"/></svg></div><div class="pht"><h1>Personal Vault</h1><p>Personal pieces I have made: letters, gifts and things that matter to me</p></div></div>
+</div></section>
+<section class="sec" id="vault-items" data-pg="vault"><div class="wrap">
+<div class="lockbox card" id="lockbox">
+ <div class="padlock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10.5" width="16" height="10.5" rx="2.2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.2" r="1.5"/><path d="M12 16.7v1.8"/></svg></div>
+ <h3>This vault is locked</h3>
+ <p>Personal pieces are kept private. Enter the key to open it.</p>
+ <form id="vform" autocomplete="off"><input id="vkey" type="password" inputmode="numeric" placeholder="Enter key" aria-label="Vault key"><button type="submit">Unlock</button></form>
+ <small id="vmsg" role="status"></small>
+</div>
+<div id="vaultbox" hidden></div>
+<div class="relock" id="relock" hidden><button type="button" id="vlock">Lock vault</button></div>
+</div></section>
+
+<section class="phs" data-pg="contact"><div class="wrap">
+<div class="ph"><div class="phi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div><div class="pht"><h1>Contact</h1><p>Available for IT roles in Qatar • Valid QID</p></div><div class="phr"><a class="pill" href="https://www.linkedin.com/in/joseph-edwin-agbo">LinkedIn</a></div></div>
+
+</div></section>
+<section class="sec" id="contact" data-pg="contact"><div class="wrap">
 <div class="kick">Contact</div><h2>Let's work together</h2>
 <div class="ct">
  <div><h3>Open to new roles in Qatar</h3><p>IT Administrator, System and Network Administrator, IT Support and backend developer roles. Available to start quickly.</p></div>
@@ -356,9 +682,9 @@ const chips=a=>`<div class="chips">${a.map(x=>`<span>${esc(x)}</span>`).join('')
 document.getElementById('skills').innerHTML=[['Systems and networks',['Windows','Linux','Servers','Routers','Firewalls','LAN/WAN','Wi-Fi','TCP/IP','Backups','Patching']],['Security',['Vulnerability assessment','Penetration testing','Hardening','Access control','Phishing awareness']],['Development',['Python','FastAPI','REST APIs','JWT/OAuth2','JavaScript','HTML','CSS','C#','PyTest']],['Data and tools',['MySQL','PostgreSQL','SQL','Docker','Git','Payment gateway APIs']]].map(([h,a])=>`<div><b>${esc(h)}</b>${chips(a)}</div>`).join('');
 
 const jobs=[
- ['May 2026 – Present','Part-time','Backend Developer & IT Administrator','Mwajumaqatar.com · Doha',['Build Python/FastAPI microservices and REST APIs secured with JWT, OAuth2 and rate limiting','Manage MySQL and PostgreSQL databases','Containerise services with Docker, write PyTest suites and run vulnerability assessments']],
- ['Mar 2026 – Present','Full-time','IT Administrator & Developer','Q360 Solutions, Noble Services Qatar & Active8 · Doha',['Manage the full IT and network architecture of three companies: routers, firewalls, Wi-Fi, servers, connectivity and user accounts','Resolve incidents and support users; secure systems through access control, patching, backups and monitoring','Developed a staff database application (Q360), business software, a company website (Noble Services) and online stores with payment integration (Active8)']],
- ['Jan 2026 – Present','Part-time','IT Administrator','Almonedy Services Qatar · Doha',['Manage IT systems, network security and backend services','Develop web applications with Python backends']],
+ ['May 2026 – Oct 2026','Part-time','Backend Developer & IT Administrator','Mwajumaqatar.com · Doha',['Build Python/FastAPI microservices and REST APIs secured with JWT, OAuth2 and rate limiting','Manage MySQL and PostgreSQL databases','Containerise services with Docker, write PyTest suites and run vulnerability assessments']],
+ ['Mar 2026 – Present','Full-time','IT Administrator & Developer','Noble Services Qatar, Q360 Solutions & Active8 (Al Thani-owned) · Doha',['IT Administrator for three Al Thani-owned companies; manage their full IT and network architecture: routers, firewalls, Wi-Fi, servers, connectivity and user accounts','Resolve incidents and support users; secure systems through access control, patching, backups and monitoring','Developed a staff database application (Q360), business software, a company website (Noble Services) and the Active8 online store on Shopify (shopactive8.com); built and maintain the Q360 Solutions website']],
+ ['Jan 2026 – Oct 2026','Part-time','IT Administrator','Almonedy Services Qatar · Doha',['Manage IT systems, network security and backend services','Develop web applications with Python backends']],
  ['Dec 2024 – Apr 2026','','IT Administrator / Office Administrator','Aldehreez Manpower · Doha',['Hardened servers and workstations; performed security testing and vulnerability scans','Designed and delivered phishing and security awareness training','Managed the website, online portal, user accounts and the database of candidate, visa and payroll records']],
  ['Mar 2023 – Dec 2023','','IT Administrator','Big Neo Tech · Doha',['Administered IT systems, networks and servers with 99%+ uptime through monitoring, backup verification and security audits']],
  ['Jan 2022 – Feb 2023','','IT Administrator','Q360 Solutions · Doha',['Managed servers and REST API services','Introduced Git version control and Docker-based deployments']],
@@ -367,8 +693,10 @@ const jobs=[
 document.getElementById('jobs').innerHTML=jobs.map(([d,t,r,c,b])=>`<div class="job card"><div class="jh"><h3>${esc(r)}${t?`<span class="tag">${esc(t)}</span>`:''}</h3><span class="dt">${esc(d)}</span></div><p class="co">${esc(c)}</p><ul>${b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
 
 document.getElementById('plist').innerHTML=[
- ['go','In progress · case study below','Noble Services Files – cloud shared folders','Secure shared-folder system built in-house on a QAR 0 budget: two-factor sign-in, office-network rule with approved work from home, owner-only delete and a full activity log.',['PHP 8','MySQL','2FA','Security']],
- ['ok','Delivered','Online stores with payment integration','E-commerce stores for Active8 with integrated payment gateway APIs.',['Web','Payment APIs','JavaScript']],
+ ['ok','Live · case study below','Noble Services Cloud System','Main Hub for staff files, a separate Admin website and an IT Tracker, live on the company domain since Dec 2026: email-code sign-in, home PIN for remote admin, staff self sign-up and work evidence for experience letters.',['cPanel','MySQL','DNS / SSL','Security']],
+ ['ok','Live · built on Shopify','Active8 online store – shopactive8.com','Designed and built the Active8 e-commerce store on Shopify: theme customisation, product catalogue, payment setup and ongoing management.',['Shopify','E-commerce','Payments','Theme design']],
+ ['ok','Live · case study below','Meta Pixel tracking – Active8','Installed the Meta Pixel on shopactive8.com as a Shopify custom pixel with shopping events, verified live with Meta Pixel Helper, ready for Facebook and Instagram ads.',['Shopify','Meta Pixel','JavaScript','Analytics']],
+ ['ok','Live · managed','Q360 Solutions website','Built and manage the Q360 Solutions company website, continuously fine-tuning its design, content and performance.',['Web','Hosting','Maintenance']],
  ['ok','Live · production','HR Portal – Noble Services & Q360','People, payroll and contracts in one place for two companies: staff records and documents, attendance and payroll, leave, tickets and settlements. Role-based access with every sign-in logged; backend on Supabase (PostgreSQL).',['Supabase','PostgreSQL','Auth','Web app']],
  ['ok','Live','Staff Portal – Aldehreez Manpower','Staff web app built on Firebase, using Firestore for data and Firebase Authentication for secure sign-in.',['Firebase','Firestore','Authentication']],
  ['ok','Delivered','Staff database application','A staff database system for Q360 Solutions to manage employee records.',['Database','SQL','Backend']],
@@ -379,14 +707,21 @@ document.getElementById('plist').innerHTML=[
 
 document.getElementById('sch').innerHTML=[['CYBERSURE – Erasmus Mundus Joint Master (NTNU, Norway, with DTU, KTH, Aalto, Tartu, EURECOM, TU Graz)','Cybersecurity and Assurance','go','Applied · under consideration'],['CYBERUS – Erasmus Mundus Joint Master','Cybersecurity','bl','Planning to apply']].map(([a,b,k,c])=>`<tr><td data-l="Programme"><b>${esc(a)}</b></td><td data-l="Field">${esc(b)}</td><td data-l="Status"><span class="badge ${k}" style="margin:0">${esc(c)}</span></td></tr>`).join('');
 
-document.getElementById('certs').innerHTML=[['Certified Ethical Hacker (CEH v12) training – EC-Council / Aptech Qatar','2024'],['Introduction to Cyber Security – TryHackMe','2024'],['PMP Project Management: Fundamental Concepts – Alison','2024'],['Diploma in Ethical Hacking – Alison','2026'],['Understanding Research Methods – Alison','2026']].map(([a,b])=>`<li><span>${esc(a)}</span><span>${esc(b)}</span></li>`).join('');
+document.getElementById('certs').innerHTML=[['Certified Ethical Hacker (CEH v12) training – EC-Council / Aptech Qatar','2024'],['Introduction to Cyber Security – TryHackMe','2024'],['PMP Project Management: Fundamental Concepts – Alison','Jun 2024'],['Diploma in Ethical Hacking – Alison','Oct 2026'],['Understanding Research Methods – Alison','Sep 2026'],['Aviatrix Certified Engineer (ACE) – Multicloud Network Associate','In progress']].map(([a,b])=>`<li><span>${esc(a)}</span><span>${esc(b)}</span></li>`).join('');
 
 const gal=[['result-bingham.jpg','BSc IT – Final results','Bingham University · CGPA 3.63, Second Class Upper'],['cert-ceh-aptech.jpg','CEH v12 – Certificate of Completion','Aptech Qatar, July 2024'],['cert-ceh-ec.jpg','CEH v12 – Certificate of Attendance','EC-Council, August 2024'],['cert-alison-itm.jpg','Diploma in IT Management','Alison, 85%'],['cert-thm.jpg','Introduction to Cyber Security','TryHackMe, 2024']];
 const th=([s,t,d])=>`<button class="th" data-src="${esc(s)}" data-t="${esc(t)}"><img src="${esc(s)}" alt="${esc(t)}" loading="lazy"><span>${esc(t)}</span><small>${esc(d)}</small></button>`;
 document.getElementById('gal').innerHTML=gal.map(th).join('');
-document.getElementById('review').innerHTML=[['work-jcerp-review.jpg','JCERP – submitted review','Reviewer record on Digital Commons, Nov 2026'],['work-jcerp-thanks.jpg','JCERP – editors\' thank-you','Confirmation from the journal editors']].map(th).join('');
+document.getElementById('review').innerHTML=[['work-jcerp-invite1.jpg','JCERP – first invitation','Invited by the editor to review MS #1390, Nov 2026 (title and link blurred)'],['work-jcerp-invite2.jpg','JCERP – second invitation','Invited by the editor to review MS #1394, Dec 2026 (title and link blurred)'],['work-jcerp-review.jpg','JCERP – submitted review','Reviewer record on Digital Commons, Nov 2026'],['work-jcerp-thanks.jpg','JCERP – editors\' thank-you','Confirmation from the journal editors'],['work-jcerp-review2.jpg','JCERP – second review submitted','MS #1394 reviewer record, Dec 2026 (title and summary blurred)'],['work-jcerp-done2.jpg','JCERP – review received','Editors confirm receipt of the MS #1394 review, Dec 2026']].map(th).join('');
+document.getElementById('hrd').innerHTML=[['hr-login.jpg','Company and role sign-in','Access code per company and role'],['hr-dashboard.jpg','HR dashboard','Joined-by-month filter, department totals and contract alerts'],['hr-staff.jpg','Staff database','Status cards and staff list (personal data blurred)']].map(th).join('');
 document.getElementById('work').innerHTML=[['work-hr-login.jpg','HR Portal – sign-in screen','Multi-company, role-based access'],['work-hr-supabase.jpg','HR Portal – Supabase backend','Production database, healthy status'],['work-staff-firebase.jpg','Staff Portal – Firebase project','Firestore and Authentication']].map(th).join('');
+document.getElementById('nsadmin').innerHTML=[['ns-admin-overview.jpg','Admin console – overview','Work-from-home requests, folder requests, locked accounts, refused attempts and storage'],['ns-admin-staff.jpg','Admin console – staff','Add user, roles, outside-office approvals, edit and deactivate (personal data blurred)']].map(th).join('');
+document.getElementById('pixel').innerHTML=[['mp-1.jpg','1. Adding a custom pixel','Shopify: Settings, Customer events, Add custom pixel'],['mp-2.jpg','2. Pixel code and events','Base code plus product view, add to cart, checkout and purchase'],['mp-3.jpg','3. Pixel connected','Saved and connected in Shopify'],['mp-4.jpg','4. Verified on the live store','Meta Pixel Helper reports the pixel Active'],['mp-5.jpg','5. Events firing','PageView, ViewContent, AddToCart and InitiateCheckout received']].map(th).join('');
+document.getElementById('nslive').innerHTML=[['ns-diagram.jpg','How it fits together','Main Hub, Admin website, IT Tracker, HR portal and email'],['ns-admin-pin.jpg','Admin website – home PIN saved','Remote admin needs password, email code and PIN'],['ns-dns.jpg','GoDaddy DNS – SPF record updated','The email fix (values blurred)'],['ns-tracker.jpg','IT Tracker – Add work','The printer job recorded with 3 photos'],['ns-printer-open.jpg','Printer – waste toner box','Full box and spilled magenta toner'],['ns-printer.jpg','Canon imageRUNNER ADVANCE','After the toner service'],['ns-testpage.jpg','Colour test page','All colours solid, no streaks']].map(th).join('');
 document.getElementById('nsf').innerHTML=[['nsf-01.jpg','Staff sign-in','Shows the “Office network” badge'],['nsf-02.jpg','Two-factor step','6-digit code from the phone (demo shows it on screen)'],['nsf-03.jpg','Staff home','Own department’s Internal and Shared folders; others need a request'],['nsf-04.jpg','Inside a folder','Only the uploader can delete a file'],['nsf-05.jpg','Outside the office','Waits for the administrator to approve working from home'],['nsf-06.jpg','Admin overview','What needs attention today, storage, latest activity'],['nsf-07.jpg','Work-from-home approvals','Approve or deny for a set number of days'],['nsf-08.jpg','Activity log','Every action recorded, exportable to CSV'],['nsf-09.jpg','System health checks','HTTPS, secure cookies, storage outside web root, 2FA'],['nsf-10.jpg','Architecture','Two websites, one program, one database, private file store'],['nsf-11.jpg','Project life cycle','Stages with the sponsor’s decision points'],['nsf-12.jpg','Tracker life cycle','Drawn automatically by the project tracker']].map(th).join('');
+document.getElementById('kvs').innerHTML=[['kv-audiomack-profile.jpg','Audiomack profile','Verified · 6,093 plays · 117 followers'],['kv-spotify.jpg','Spotify profile','34 monthly listeners'],['kv-audiomack.jpg','Weekly plays','309 plays, 163 listeners, 54 new followers'],['kv-stream-mins.jpg','Time streamed','1.1K minutes'],['kv-stream-countries.jpg','Top countries','Nigeria, US, UK, Qatar, Australia']].map(th).join('');
+document.getElementById('kv').innerHTML=[['kv-01.jpg','On stage','Live show, signature cap and camo shorts'],['kv-02.jpg','On stage','Performing to a full hall'],['kv-03.jpg','Performance','Live set with the crew'],['kv-04.jpg','“Would You” cover','Kavah x Risky Intl single, cap look'],['kv-05.jpg','“Would You” cover','Black-and-white edition'],['kv-06.jpg','Studio shoot','Striped polo, denim shorts, white socks'],['kv-07.jpg','Studio shoot','Seated pose'],['kv-08.jpg','Studio shoot','Full look'],['kv-09.jpg','Studio shoot','Full look, second angle'],['kv-10.jpg','Casual look','Cap, tee and shorts'],['kv-11.jpg','Casual look','Off-stage styling']].map(th).join('');
+document.getElementById('tar').innerHTML=[['tar-01.jpg','Sunset badge tee set','Tee, denim shorts and sleeve signature'],['tar-02.jpg','Gold badge tee set','Gold-foil badge edition'],['tar-03.jpg','Badge tee','Small chest badge, oversized fit'],['tar-04.jpg','Tank top','Acid-wash with full badge'],['tar-05.jpg','Polo','Plaid collar, embroidered badge'],['tar-06.jpg','Camo denim shorts','Badge and script signature'],['tar-07.jpg','Navy cap','Gold satin lining'],['tar-08.jpg','Acid-wash cap','Leather strap, side badge'],['tar-09.jpg','Cropped suit – black','Badge pin on the lapel'],['tar-10.jpg','Gold-button suit – navy','Double-breasted tailoring']].map(th).join('');
 document.getElementById('cvw').innerHTML=[['cv-1.jpg','CV – page 1','Profile, education, research, experience'],['cv-2.jpg','CV – page 2','Experience, certifications, skills, references']].map(th).join('');
 
 const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbt=document.getElementById('lbt');
@@ -398,6 +733,41 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 
 for(const b of document.querySelectorAll('.cp')){b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.v);b.textContent='Copied'}catch(e){b.textContent='Select to copy'}setTimeout(()=>{b.textContent='Copy'},1800)})}
 }
+(function(){var n=document.getElementById('nav'),b=document.getElementById('burger');
+b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'✕':'☰'});
+document.querySelectorAll('#menu a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');b.textContent='☰';b.setAttribute('aria-expanded','false')})});
+})();
+(function(){
+var secs=[].slice.call(document.querySelectorAll('[data-pg]'));
+var links=[].slice.call(document.querySelectorAll('#menu a[data-go]'));
+var pages={};secs.forEach(function(e){pages[e.getAttribute('data-pg')]=1});
+function show(h){
+ h=(h||'').replace('#','')||'home';
+ var pg=pages[h]?h:null,target=null;
+ if(!pg){target=document.getElementById(h);var c=target&&target.closest('[data-pg]');pg=c?c.getAttribute('data-pg'):'home';if(h==='top')target=null;}
+ secs.forEach(function(e){var on=e.getAttribute('data-pg')===pg;e.hidden=!on;});
+ links.forEach(function(a){a.classList.toggle('on',a.getAttribute('data-go')===pg)});
+ var cta=document.querySelector('.navcta');if(cta)cta.style.visibility=pg==='contact'?'hidden':'';
+ var nav=document.getElementById('nav');if(nav)nav.classList.remove('open');
+ if(target&&!pages[h]){setTimeout(function(){target.scrollIntoView({behavior:'smooth',block:'start'})},30)}else{window.scrollTo(0,0)}
+ document.title=pg==='home'?'Joseph Edwin Agbo':'Joseph Edwin Agbo · '+(pg.charAt(0).toUpperCase()+pg.slice(1));
+}
+window.addEventListener('hashchange',function(){show(location.hash)});
+show(location.hash);
+})();
+(function(){
+var B=null;
+var f=document.getElementById('vform'),k=document.getElementById('vkey'),m=document.getElementById('vmsg'),box=document.getElementById('vaultbox'),lk=document.getElementById('lockbox'),rl=document.getElementById('relock');
+function b64(x){var s=atob(x),a=new Uint8Array(s.length);for(var i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return a}
+async function open(code){if(!B){B=await fetch('vault.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('load');return r.text()})}var d=JSON.parse(B),enc=new TextEncoder();
+ var base=await crypto.subtle.importKey('raw',enc.encode(code),'PBKDF2',false,['deriveKey']);
+ var key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(d.s),iterations:250000,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+ var pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(d.i)},key,b64(d.c));return new TextDecoder().decode(pt)}
+f.addEventListener('submit',async function(e){e.preventDefault();m.textContent='Checking…';
+ try{var h=await open(k.value.trim());box.innerHTML=h;box.hidden=false;lk.hidden=true;rl.hidden=false;m.textContent='';k.value=''}
+ catch(err){m.textContent=window.crypto&&crypto.subtle?'Wrong key. Try again.':'This browser cannot open the vault.';k.select()}});
+document.getElementById('vlock').addEventListener('click',function(){box.innerHTML='';box.hidden=true;lk.hidden=false;rl.hidden=true});
+})();
 </script>
 </body>
 </html>
