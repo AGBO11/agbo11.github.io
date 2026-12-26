@@ -118,6 +118,15 @@ table.dl td:first-child{white-space:nowrap;color:#fff;font-weight:600}
 #vform button,#vlock{background:#3b82f6;color:#fff;border:0;border-radius:10px;padding:11px 18px;font:inherit;font-weight:600;cursor:pointer}
 #vlock{background:transparent;border:1px solid var(--line);color:var(--soft)}
 #vmsg{display:block;min-height:20px;margin-top:10px;color:#f87171}
+.vghost{background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:11px 18px;font:inherit;font-weight:600;cursor:pointer;margin-left:6px}
+.vghost:hover{border-color:#3b82f6}
+#vchgbox{margin:16px auto 0;max-width:560px}
+#vnew{display:flex;gap:8px;flex-wrap:wrap}
+#vnew input{flex:1 1 150px;min-width:0;background:#0b1016;border:1px solid var(--line);border-radius:10px;padding:11px 14px;color:var(--ink);font:inherit;font-size:16px;letter-spacing:.15em;text-align:center}
+#vnew input:focus{outline:none;border-color:#3b82f6}
+#vnew button{background:#3b82f6;color:#fff;border:0;border-radius:10px;padding:11px 18px;font:inherit;font-weight:600;cursor:pointer}
+#vnmsg{display:block;min-height:20px;margin-top:10px;color:var(--soft);line-height:1.5}
+#vnmsg.err{color:#f87171}#vnmsg.ok{color:#34d399}
 .relock{text-align:center;margin-top:22px}
 .vg{grid-template-columns:repeat(auto-fill,minmax(220px,260px));margin-top:18px}
 .v21{grid-template-columns:minmax(220px,260px)!important}.v21 .th img{height:300px;object-fit:cover;object-position:center 25%}
@@ -302,7 +311,7 @@ table.dl td:first-child{white-space:nowrap;color:#fff;font-weight:600}
 </style>
 <section class="phs" data-pg="projects"><div class="wrap">
 <div class="ph"><div class="phi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 13 9 5 9-5"/></svg></div><div class="pht"><h1>Projects</h1><p>Systems, websites and software I have built</p></div><div class="phr"><a class="pill" href="#case-files">Cloud System</a> <a class="pill" href="#case-pixel">Meta Pixel</a></div></div>
-<div class="kp"><a class="k a1" href="#plist"><span>Projects</span><b>9</b><small>Built and delivered</small><i class="ka">→</i></a><a class="k a2" href="#case-files"><span>Case studies</span><b>2</b><small>Cloud System · Meta Pixel</small><i class="ka">→</i></a><a class="k a3" href="#case-files"><span>Budget</span><b>QAR 0</b><small>In-house build</small><i class="ka">→</i></a><a class="k a4" href="#case-files"><span>Automated checks</span><b>99</b><small>All passing</small><i class="ka">→</i></a></div>
+<div class="kp"><a class="k a1" href="#plist"><span>Projects</span><b>10</b><small>Built and delivered</small><i class="ka">→</i></a><a class="k a2" href="#case-files"><span>Case studies</span><b>2</b><small>Cloud System · Meta Pixel</small><i class="ka">→</i></a><a class="k a3" href="#case-files"><span>Budget</span><b>QAR 0</b><small>In-house build</small><i class="ka">→</i></a><a class="k a4" href="#case-files"><span>Automated checks</span><b>99</b><small>All passing</small><i class="ka">→</i></a></div>
 </div></section>
 <section class="sec" id="projects" data-pg="projects"><div class="wrap">
 <div class="kick">Portfolio</div><h2>Projects I have built</h2>
@@ -653,7 +662,13 @@ table.dl td:first-child{white-space:nowrap;color:#fff;font-weight:600}
  <small id="vmsg" role="status"></small>
 </div>
 <div id="vaultbox" hidden></div>
-<div class="relock" id="relock" hidden><button type="button" id="vlock">Lock vault</button></div>
+<div class="relock" id="relock" hidden><button type="button" id="vlock">Lock vault</button> <button type="button" id="vchg" class="vghost">Change key</button>
+<div id="vchgbox" class="card" hidden>
+ <h3 style="margin:0 0 6px;font-size:17px">Create a new key</h3>
+ <p style="margin:0 0 12px;color:var(--soft);font-size:14px">Type your new key twice. Your browser re-locks the vault with it and saves a new <b>vault.json</b> file. Upload that file to GitHub to make the new key work on your website.</p>
+ <form id="vnew" autocomplete="off"><input id="vk1" type="password" placeholder="New key" aria-label="New key"><input id="vk2" type="password" placeholder="Type it again" aria-label="Confirm new key"><button type="submit">Save new key</button></form>
+ <small id="vnmsg" role="status"></small>
+</div></div>
 </div></section>
 
 <section class="phs" data-pg="contact"><div class="wrap">
@@ -786,7 +801,7 @@ window.addEventListener('hashchange',function(){show(location.hash)});
 show(location.hash);
 })();
 (function(){
-var B=null;
+var B=null,H=null;
 var f=document.getElementById('vform'),k=document.getElementById('vkey'),m=document.getElementById('vmsg'),box=document.getElementById('vaultbox'),lk=document.getElementById('lockbox'),rl=document.getElementById('relock');
 function b64(x){var s=atob(x),a=new Uint8Array(s.length);for(var i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return a}
 async function open(code){if(!B){B=await fetch('vault.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('load');return r.text()})}var d=JSON.parse(B),enc=new TextEncoder();
@@ -794,9 +809,27 @@ async function open(code){if(!B){B=await fetch('vault.json',{cache:'no-store'}).
  var key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(d.s),iterations:250000,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
  var pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(d.i)},key,b64(d.c));return new TextDecoder().decode(pt)}
 f.addEventListener('submit',async function(e){e.preventDefault();m.textContent='Checking…';
- try{var h=await open(k.value.trim());box.innerHTML=h;box.hidden=false;lk.hidden=true;rl.hidden=false;m.textContent='';k.value=''}
+ try{var h=await open(k.value.trim());H=h;box.innerHTML=h;box.hidden=false;lk.hidden=true;rl.hidden=false;m.textContent='';k.value=''}
  catch(err){m.textContent=window.crypto&&crypto.subtle?'Wrong key. Try again.':'This browser cannot open the vault.';k.select()}});
-document.getElementById('vlock').addEventListener('click',function(){box.innerHTML='';box.hidden=true;lk.hidden=false;rl.hidden=true});
+document.getElementById('vlock').addEventListener('click',function(){box.innerHTML='';H=null;box.hidden=true;lk.hidden=false;rl.hidden=true;cb.hidden=true});
+var cb=document.getElementById('vchgbox'),nm=document.getElementById('vnmsg');
+document.getElementById('vchg').addEventListener('click',function(){cb.hidden=!cb.hidden;if(!cb.hidden)document.getElementById('vk1').focus()});
+function tob64(u){var s='',n=0x8000;for(var i=0;i<u.length;i+=n)s+=String.fromCharCode.apply(null,u.subarray(i,i+n));return btoa(s)}
+document.getElementById('vnew').addEventListener('submit',async function(e){e.preventDefault();
+ var a=document.getElementById('vk1').value.trim(),c=document.getElementById('vk2').value.trim();nm.className='';
+ if(!H){nm.className='err';nm.textContent='Unlock the vault first.';return}
+ if(a.length<4){nm.className='err';nm.textContent='Use at least 4 characters.';return}
+ if(a!==c){nm.className='err';nm.textContent='The two keys do not match.';return}
+ nm.textContent='Locking with your new key…';
+ try{var enc=new TextEncoder(),salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12));
+  var base=await crypto.subtle.importKey('raw',enc.encode(a),'PBKDF2',false,['deriveKey']);
+  var key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:salt,iterations:250000,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['encrypt']);
+  var ct=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv:iv},key,enc.encode(H)));
+  var out=JSON.stringify({s:tob64(salt),i:tob64(iv),c:tob64(ct)});B=out;
+  var url=URL.createObjectURL(new Blob([out],{type:'application/json'})),l=document.createElement('a');l.href=url;l.download='vault.json';document.body.appendChild(l);l.click();l.remove();setTimeout(function(){URL.revokeObjectURL(url)},60000);
+  document.getElementById('vk1').value='';document.getElementById('vk2').value='';
+  nm.className='ok';nm.innerHTML='Done. A new <b>vault.json</b> has been saved to your Downloads. Upload it to GitHub (Add file → Upload files → Commit changes). Until you do, your website still opens with the old key.'}
+ catch(err){nm.className='err';nm.textContent='Could not create the new key in this browser. Try Chrome on a computer.'}});
 })();
 </script>
 <script>
